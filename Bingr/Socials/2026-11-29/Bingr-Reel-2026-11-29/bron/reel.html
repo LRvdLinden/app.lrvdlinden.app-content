@@ -1,0 +1,219 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#050505;color:#fff;font-family:Inter,sans-serif}
+#root{position:absolute;inset:0;overflow:hidden;background:#050505}
+.bg{position:absolute;inset:-200px;will-change:transform}
+.abs{position:absolute;will-change:transform,opacity}
+h1,h2{font-family:'Inter Display',Inter;font-weight:900;letter-spacing:-.02em;line-height:1.02}
+.red{color:#E50914}
+.pill{display:inline-flex;align-items:center;gap:14px;border-radius:999px;font-weight:800;white-space:nowrap}
+.sc{position:absolute;inset:0;overflow:hidden}
+.phone{position:absolute;width:667px;height:1404px;filter:drop-shadow(0 40px 70px rgba(0,0,0,.75))}
+.word{font-family:'Inter Display',Inter;font-weight:900;letter-spacing:-.01em;position:relative;line-height:1}
+.word:after{content:"";position:absolute;left:0;right:0;bottom:-.14em;height:.09em;background:#E50914;border-radius:9px}
+.kick{font-size:48px;font-weight:800;letter-spacing:.02em;color:#ff4a52}
+.tile{position:absolute;width:150px;height:150px;border-radius:34px;display:flex;align-items:center;justify-content:center}
+.card{position:absolute;background:#141416;border:2px solid rgba(255,255,255,.08);border-radius:40px;box-shadow:0 40px 90px rgba(0,0,0,.6)}
+.row{display:flex;align-items:center;gap:28px;height:116px;padding:0 36px;border-bottom:2px solid rgba(255,255,255,.07);font-size:48px;font-weight:700}
+.tv{position:absolute;border-radius:26px;overflow:hidden;border:10px solid #1b1b1d;box-shadow:0 40px 90px rgba(0,0,0,.7)}
+.tv img{display:block;width:100%}
+</style></head><body><div id="root">
+<div class="bg" id="bg"></div>
+<!-- S1 hook -->
+<div class="sc" id="s1">
+  <div id="tiles"></div>
+  <div class="abs" id="h1a" style="left:70px;right:70px;top:640px;text-align:center"><h1 style="font-size:132px">Too many<br>IPTV apps?</h1></div>
+  <div class="abs" id="flash" style="left:0;top:0;width:1080px;height:1920px;background:#fff;opacity:0"></div>
+  <div class="abs" id="h1b" style="left:60px;right:60px;top:880px;text-align:center"><img id="h1icon" src="assets/icon.png" style="width:260px;height:260px;border-radius:58px;display:block;margin:0 auto 50px;box-shadow:0 30px 80px rgba(229,9,20,.45)"><h1 style="font-size:120px">All your IPTV.<br><span class="red">One place.</span></h1></div>
+</div>
+<!-- S2 home -->
+<div class="sc" id="s2">
+  <div class="abs" id="s2t" style="left:64px;top:270px;width:820px"><div class="kick">BINGR</div><h2 style="font-size:100px;margin-top:14px">Looks like<br>a streaming<br>service.</h2></div>
+  <img class="phone abs" id="s2b" src="assets/ph_cat.png" style="left:60px;top:1000px">
+  <img class="phone abs" id="s2a" src="assets/ph_home.png" style="left:380px;top:900px">
+</div>
+<!-- S3 guide -->
+<div class="sc" id="s3">
+  <div class="abs" id="s3t" style="left:64px;top:270px;width:900px"><div class="kick">LIVE TV</div><h2 style="font-size:100px;margin-top:14px">A TV guide<br>with live<br>preview.</h2></div>
+  <img class="phone abs" id="s3p" src="assets/ph_guide.png" style="left:300px;top:880px">
+  <div class="abs pill" id="s3c1" style="left:60px;top:1130px;background:#E50914;font-size:52px;padding:22px 40px">LIVE now</div>
+  <div class="abs pill" id="s3c2" style="left:60px;top:1290px;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.25);font-size:48px;padding:20px 38px">Watch right away</div>
+</div>
+<!-- S4 catch-up -->
+<div class="sc" id="s4">
+  <div class="abs" id="s4t" style="left:64px;top:270px;width:950px"><div class="pill" style="background:rgba(229,9,20,.18);border:2px solid rgba(229,9,20,.7);font-size:46px;padding:14px 34px">New in 1.1.3</div><h2 style="font-size:104px;margin-top:30px">Missed it?<br><span class="red">Watch it back.</span></h2></div>
+  <div class="card abs" id="s4c" style="left:60px;top:790px;width:960px;height:720px;overflow:hidden">
+    <div style="display:flex;gap:16px;padding:34px 30px 28px;white-space:nowrap">
+      <span class="pill" style="background:#262628;font-size:44px;padding:14px 26px">All</span>
+      <span class="pill" style="background:#262628;font-size:44px;padding:14px 26px">Recent</span>
+      <span class="pill" id="cuChip" style="background:#262628;font-size:44px;padding:14px 26px">Catch-up</span>
+    </div>
+    <div class="row" style="color:#8d8d92;font-weight:600"><span>19:00</span><span>Evening News</span></div>
+    <div class="row" id="cuRow" style="font-weight:800"><span>20:00</span><span>Football: semi-final</span></div>
+    <div id="cuBtnWrap" style="padding:30px 36px 0"><div class="pill" id="cuBtn" style="background:#fff;color:#000;font-size:52px;padding:26px 48px">&#9654;&#xFE0E; Watch from the start</div></div>
+    <div style="position:absolute;left:36px;right:36px;top:600px;height:14px;border-radius:7px;background:#2c2c2f" id="cuBar"><div id="cuFill" style="height:100%;border-radius:7px;background:#E50914;width:70%"></div><div id="cuHead" style="position:absolute;top:-17px;width:48px;height:48px;border-radius:50%;background:#fff;margin-left:-24px"></div></div>
+    <div id="cuLbl" style="position:absolute;left:36px;top:640px;font-size:48px;font-weight:800;color:#d8d8dc">Rewind &amp; seek</div>
+  </div>
+</div>
+<!-- S5 continue -->
+<div class="sc" id="s5">
+  <div class="abs" id="s5t" style="left:64px;top:270px;width:950px"><div class="kick">CONTINUE WATCHING</div><h2 style="font-size:100px;margin-top:14px">New episode?<br><span class="red">You'll see it.</span></h2></div>
+  <div class="abs" id="s5b" style="left:50px;top:900px;width:400px;height:520px;border-radius:30px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.6)"><img src="assets/polder.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+  <div class="abs" id="s5a" style="left:290px;top:830px;width:740px;height:487px;border-radius:36px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.7);background:#000">
+    <img src="assets/aurora.jpg" style="width:100%;height:100%;object-fit:cover">
+    <div id="ban" style="position:absolute;left:0;top:44px;background:#E50914;font-size:50px;font-weight:900;padding:18px 46px 18px 40px;border-radius:0 14px 14px 0;box-shadow:0 10px 30px rgba(0,0,0,.5)">New episode</div>
+    <div style="position:absolute;left:0;right:0;bottom:0;height:16px;background:rgba(255,255,255,.25)"><div id="pg" style="height:100%;width:58%;background:#E50914"></div></div>
+  </div>
+</div>
+<!-- S6 servers -->
+<div class="sc" id="s6">
+  <div class="abs" id="s6t" style="left:64px;top:270px;width:950px"><div class="kick">ALL SERVERS</div><h2 style="font-size:104px;margin-top:14px">One list.<br><span class="red">Every server.</span></h2></div>
+  <div id="srv"></div>
+  <div class="card abs" id="s6c" style="left:90px;top:900px;width:900px;height:610px;overflow:hidden">
+    <div class="row" style="color:#ff4a52;font-size:44px"><span>COMBINED LIST</span></div>
+    <div id="lst"></div>
+  </div>
+</div>
+<!-- S7 devices -->
+<div class="sc" id="s7">
+  <div class="abs" id="s7t" style="left:64px;top:270px;width:950px"><div class="kick">ONE APP</div><h2 style="font-size:104px;margin-top:14px">On every<br>screen you own.</h2></div>
+  <div class="tv abs" id="s7tv" style="left:30px;top:640px;width:820px;height:486px"><img src="assets/tv_guide.jpg"></div>
+  <div class="tv abs" id="s7mac" style="left:330px;top:810px;width:720px;height:450px;border-radius:18px"><img src="assets/mac_home.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+  <div id="chips"></div>
+</div>
+<!-- S8 premium -->
+<div class="sc" id="s8">
+  <div class="abs" id="s8t" style="left:64px;top:300px;width:950px"><div class="kick">PREMIUM</div><h2 style="font-size:112px;margin-top:14px">Pick your<br><span class="red">plan.</span></h2></div>
+  <div id="plans"></div>
+</div>
+<!-- S9 CTA -->
+<div class="sc" id="s9">
+  <img class="abs" id="s9i" src="assets/icon.png" style="left:380px;top:300px;width:320px;height:320px;border-radius:72px;box-shadow:0 40px 100px rgba(229,9,20,.5)">
+  <div class="abs" id="s9w" style="left:0;width:1080px;top:700px;text-align:center"><span class="word" style="font-size:150px">BINGR</span></div>
+  <div class="abs" id="s9h" style="left:60px;right:60px;top:905px;text-align:center"><h2 style="font-size:84px">All your IPTV.<br>One place.</h2></div>
+  <div class="abs" id="s9u" style="left:0;width:1080px;top:1130px;text-align:center"><span class="pill" style="background:#E50914;font-size:76px;padding:26px 64px">bingr.online</span></div>
+  <div class="abs" id="s9s" style="left:0;width:1080px;top:1280px;text-align:center"><span class="pill" style="background:#fff;color:#000;font-size:50px;padding:20px 46px">Download on the App Store</span></div>
+  <div class="abs" id="s9a" style="left:0;width:1080px;top:1390px;text-align:center;font-size:46px;font-weight:700;color:#c9c9cd">Android APK: bingr.online/apk</div>
+</div>
+<div class="abs" id="wipe" style="left:0;top:0;width:1300px;height:1920px;background:#E50914;transform:translateX(-1400px) skewX(-12deg)"></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const seg=(t,a,b)=>cl((t-a)/(b-a));
+const oc=x=>1-Math.pow(1-x,3), oe=x=>x>=1?1:1-Math.pow(2,-10*x), io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const bo=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const CUTS=[0,3,7,11,15,18.5,21.5,25,27,30];
+const ids=['s1','s2','s3','s4','s5','s6','s7','s8','s9'];
+// static builds
+const tcol=['#ff7a1a','#22c55e','#ec4899','#38bdf8','#a855f7','#facc15','#ef4444','#14b8a6','#f97316'];
+const tg=['<circle cx="40" cy="40" r="20" fill="#fff"/>','<polygon points="40,18 64,60 16,60" fill="#fff"/>','<rect x="20" y="20" width="40" height="40" rx="8" fill="#fff"/>'];
+let th='';for(let i=0;i<9;i++)th+=`<div class="tile" id="t${i}" style="background:${tcol[i]}"><svg width="80" height="80">${tg[i%3]}</svg></div>`;
+$('tiles').innerHTML=th;
+const srvC=['#38bdf8','#22c55e','#a855f7'];
+let sh='';for(let i=0;i<3;i++)sh+=`<div class="abs pill" id="sv${i}" style="left:${70+i*330}px;top:740px;background:${srvC[i]}22;border:3px solid ${srvC[i]};font-size:48px;padding:20px 34px"><span style="width:26px;height:26px;border-radius:50%;background:${srvC[i]};display:block"></span>Server ${i+1}</div>`;
+$('srv').innerHTML=sh;
+const titles=[['Northlight',0],['Polder Noir',1],['The Last Harbor',2],['Station Zero',0]];
+let lh='';titles.forEach((x,i)=>lh+=`<div class="row abs" id="ls${i}" style="left:0;right:0;top:${118+i*0}px;width:100%"><span style="width:26px;height:26px;border-radius:50%;background:${srvC[x[1]]}"></span><span>${x[0]}</span></div>`);
+$('lst').innerHTML=lh;
+const dev=['iPhone','iPad','Apple TV','Mac','Android','Windows','Web'];
+let dh='';dev.forEach((d,i)=>{dh+=`<div class="pill" id="c${i}" style="background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25);font-size:48px;padding:16px 32px">${d}</div>`});
+$('chips').style.cssText='position:absolute;left:60px;right:60px;top:1340px;display:flex;flex-wrap:wrap;gap:20px';
+$('chips').innerHTML=dh;
+const plans=['Monthly','Half-year','Yearly','Lifetime'];
+let ph='';plans.forEach((p,i)=>ph+=`<div class="abs pill" id="pl${i}" style="left:64px;top:${830+i*165}px;width:900px;justify-content:space-between;background:${i==3?'#E50914':'#1a1a1c'};border:3px solid ${i==3?'#ff6a72':'rgba(255,255,255,.18)'};font-size:66px;padding:34px 50px"><span>${p}</span></div>`);
+$('plans').innerHTML=ph;
+// chips' x positions
+const rowW=[[0,0,0,0],[0,0,0]];
+function set(el,tr,op){el.style.transform=tr;if(op!==undefined)el.style.opacity=op}
+
+function render(t){
+ // scene visibility
+ let cur=0;for(let i=0;i<9;i++){if(t>=CUTS[i]&&t<CUTS[i+1])cur=i}
+ ids.forEach((id,i)=>{$(id).style.display=(i===cur)?'block':'none'});
+ // bg
+ const bg=$('bg');bg.style.background=`radial-gradient(ellipse 60% 45% at ${75+10*Math.sin(t*.6)}% ${18+4*Math.cos(t*.5)}%,rgba(229,9,20,.38),transparent 70%),radial-gradient(ellipse 70% 50% at ${15+8*Math.cos(t*.4)}% ${92}%,rgba(0,120,140,.32),transparent 70%),#050505`;
+ const lt=t-CUTS[cur]; const dur=CUTS[cur+1]-CUTS[cur];
+ const ex=seg(lt,dur-.3,dur); // exit fade
+ const T=(id,a,dx,dy,op)=>0;
+ if(cur===0){
+  const a=seg(lt,0,.5);
+  // tiles chaos 0-1.5 then suck to center
+  const suck=io(seg(lt,1.3,1.9));
+  for(let i=0;i<9;i++){const e=$('t'+i);const bx=[100,700,380,800,60,560,260,880,480][i],by=[260,330,520,1180,1330,1480,1600,900,1700][i];
+   const x=bx+Math.sin(t*3+i*1.7)*40,y=by+Math.cos(t*2.6+i)*40;
+   const px=(x*(1-suck)+465*suck),py=(y*(1-suck)+960*suck);
+   const sc=(1-suck)+.2*suck;
+   set(e,`translate(${px-75}px,${py-75}px) rotate(${Math.sin(t*2+i)*14*(1-suck)}deg) scale(${sc*bo(seg(lt,i*.04,i*.04+.4))})`,lt>1.9?0:.95)}
+  const words=lt<1.3?1:1-seg(lt,1.3,1.5);
+  set($('h1a'),`translate(0,${(1-oe(seg(lt,0,.4)))*80}px) scale(${1+.04*Math.sin(lt*6)*(lt<1.3)})`,words*a);
+  const fl=lt<1.8?0:(1-seg(lt,1.9,2.3))*.9;$('flash').style.opacity=lt>1.85?fl:0;
+  const b=seg(lt,1.9,2.5);set($('h1b'),`translate(0,${(1-bo(b))*120}px) scale(${.7+.3*bo(b)})`,b>0?oc(seg(lt,1.9,2.2)):0);
+ }
+ if(cur===1){
+  const a=oe(seg(lt,0,.7));set($('s2t'),`translate(${(1-a)*-300}px,0)`,a);
+  const p=oe(seg(lt,.1,1.0));const z=lt*14;
+  set($('s2a'),`translate(0,${(1-p)*1100-z}px) rotate(${4-p*4+lt*.4}deg) scale(${1+lt*.01})`,1);
+  const q=oe(seg(lt,.4,1.3));set($('s2b'),`translate(${(1-q)*-500}px,${(1-q)*700-z*.5}px) rotate(${-6+lt*.5}deg) scale(.9)`,q*.9);
+ }
+ if(cur===2){
+  const a=oe(seg(lt,0,.6));set($('s3t'),`translate(${(1-a)*-300}px,0)`,a);
+  const p=oe(seg(lt,.1,1));set($('s3p'),`translate(${(1-p)*500}px,${(1-p)*900-lt*16}px) rotate(${(1-p)*8-2}deg) scale(${1+lt*.01})`,1);
+  const c1=bo(seg(lt,.9,1.4));set($('s3c1'),`scale(${c1}) translate(0,${Math.sin(lt*4)*6}px)`,seg(lt,.9,1.1));
+  const c2=bo(seg(lt,1.4,1.9));set($('s3c2'),`scale(${c2})`,seg(lt,1.4,1.6));
+ }
+ if(cur===3){
+  const a=oe(seg(lt,0,.6));set($('s4t'),`translate(${(1-a)*-300}px,0)`,a);
+  const p=oe(seg(lt,.2,1));set($('s4c'),`translate(0,${(1-p)*900}px) scale(${1+lt*.006})`,p);
+  // chip highlight at 1.2
+  const hl=seg(lt,1.0,1.3);$('cuChip').style.background=hl>0.5?'#E50914':'#262628';
+  // button press at 2.0, scrub 2.3-3.6
+  const bp=seg(lt,1.4,1.8);$('cuBtn').style.transform=`scale(${bo(bp)*(lt>2.0&&lt<2.15?.93:1)})`;$('cuBtn').style.opacity=seg(lt,1.4,1.6);
+  const prog=lt<2.3?.70:(lt<3.2?.70-.55*io(seg(lt,2.3,3.2)):.15+.1*seg(lt,3.2,4));
+  $('cuFill').style.width=(prog*100)+'%';$('cuHead').style.left=(prog*100)+'%';
+  $('cuBar').style.opacity=seg(lt,1.8,2.1);$('cuLbl').style.opacity=seg(lt,2.2,2.5);
+  $('cuLbl').textContent=lt<3.2?'Rewind & seek':'Back at the start';
+  $('cuRow').style.background=lt>2.0?'rgba(229,9,20,.25)':'transparent';
+ }
+ if(cur===4){
+  const a=oe(seg(lt,0,.6));set($('s5t'),`translate(${(1-a)*-300}px,0)`,a);
+  const b=oe(seg(lt,.1,.9));set($('s5b'),`translate(${(1-b)*-500}px,${(1-b)*300}px) rotate(${-5+lt*.6}deg)`,b);
+  const f=oe(seg(lt,.3,1.1));set($('s5a'),`translate(${(1-f)*600}px,${-lt*8}px) rotate(${3-lt*.6}deg) scale(${1+lt*.012})`,f);
+  const bn=oe(seg(lt,1.2,1.7));set($('ban'),`translateX(${(1-bn)*-700}px)`,1);
+  $('pg').style.width=(30+seg(lt,.6,2)*35)+'%';
+ }
+ if(cur===5){
+  const a=oe(seg(lt,0,.6));set($('s6t'),`translate(${(1-a)*-300}px,0)`,a);
+  for(let i=0;i<3;i++){const s=bo(seg(lt,.3+i*.15,.8+i*.15));set($('sv'+i),`scale(${s})`,seg(lt,.3+i*.15,.45+i*.15))}
+  const c=oe(seg(lt,.5,1.3));set($('s6c'),`translate(0,${(1-c)*700}px)`,c);
+  titles.forEach((x,i)=>{const e=$('ls'+i);const s=oe(seg(lt,.9+i*.2,1.5+i*.2));const fromx=70+x[1]*330-90;
+   e.style.top=(118+i*116)+'px';set(e,`translate(${(1-s)*(fromx-100)}px,${(1-s)*-250}px)`,s)});
+ }
+ if(cur===6){
+  const a=oe(seg(lt,0,.6));set($('s7t'),`translate(${(1-a)*-300}px,0)`,a);
+  const tv=oe(seg(lt,.2,1));set($('s7tv'),`translate(${(1-tv)*-900}px,0) rotate(${-3+lt*.4}deg)`,tv);
+  const m=oe(seg(lt,.5,1.3));set($('s7mac'),`translate(${(1-m)*900}px,${-lt*6}px) rotate(${3-lt*.3}deg)`,m);
+  dev.forEach((d,i)=>{const e=$('c'+i);const row=i<4?0:1;const idx=i<4?i:i-4;const wid=[160,120,190,120,190,190,110][i];
+   const xs=row==0?[60,265,430,660]:[60,285,520,735];
+   const s=bo(seg(lt,1.2+i*.12,1.6+i*.12));set(e,`scale(${s})`,seg(lt,1.2+i*.12,1.3+i*.12))});
+ }
+ if(cur===7){
+  const a=oe(seg(lt,0,.5));set($('s8t'),`translate(${(1-a)*-300}px,0)`,a);
+  for(let i=0;i<4;i++){const s=oe(seg(lt,.3+i*.2,.8+i*.2));set($('pl'+i),`translate(${(1-s)*900}px,0)`,s)}
+ }
+ if(cur===8){
+  const i=bo(seg(lt,0,.6));set($('s9i'),`scale(${i}) translate(0,${Math.sin(lt*3)*6}px)`,seg(lt,0,.2));
+  const w=oe(seg(lt,.3,.8));set($('s9w'),`translate(0,${(1-w)*60}px)`,w);
+  const h=oe(seg(lt,.6,1.1));set($('s9h'),`translate(0,${(1-h)*60}px)`,h);
+  const u=bo(seg(lt,.9,1.4));set($('s9u'),`scale(${u})`,seg(lt,.9,1.1));
+  const s=oe(seg(lt,1.3,1.8));set($('s9s'),`translate(0,${(1-s)*60}px)`,s);
+  const an=oe(seg(lt,1.6,2.1));set($('s9a'),`translate(0,${(1-an)*40}px)`,an);
+ }
+ // wipe at cuts (0.18 before to .22 after), not at start
+ let wx=-1500;
+ for(let k=1;k<9;k++){const d=t-CUTS[k];if(d>-.2&&d<.25){const p=(d+.2)/.45;wx=-1500+ (p<.5? io(p*2)*1500 : 1500 + io((p-.5)*2)*1500)*1;break}}
+ // wipe travels from left(-1500) to center(0) to right(1500)
+ set($('wipe'),`translateX(${wx}px) skewX(-12deg)`);
+}
+window.render=render;
+</script></body></html>
