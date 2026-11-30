@@ -152,4 +152,6 @@ De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.112heli` (`webs
 De bronbestanden staan in de repo `LRvdLinden/app.lrvdlinden.112heli`, map `mv3/` (`mv3/tools/` voor de og-afbeelding, `mv3/social/` voor de banners).
 
 ## BingrTrack
+- `BingrTrack/AppStore/`: App Store-pakket voor versie 1.0.0 (build 13), zip `BingrTrack-AppStore-2026-11-30.zip` (23 MB): metadata in NL en EN, privacy, review-notities (zonder demo-account), app-info en 36 afbeeldingen (nl-NL en en-US; iPhone 6,3" en 6,1" en iPad 13", 6 per apparaat en taal). De schermen zijn getrouwe nabouw met zelfgetekende voorbeeldkaarten, geen simulatoropnames.
 - `BingrTrack/OG/`: og:image voor https://track.bingr.online (1200×630) in NL en EN, met alt-teksten (2026-11-30). Bron: LRvdLinden/bingr-track, map `web/og/`.
+Bronbestanden van het App Store-pakket: app-repo `LRvdLinden/bingr-track` (`AppStore/`, branch `appstore/build-13`, generator in `AppStore/generator/`).
