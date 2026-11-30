@@ -150,3 +150,6 @@ De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.112heli` (`webs
 - `MV3/Socials/`: banners voor algemene promotie van de website (alleen NL): Instagram/Facebook-post 1:1 en 4:5 en story/reels, met `posts.md` met postteksten en alt-teksten. CTA: mv3jet.nl (vanaf de set `2026-11-15-2`; de eerste set noemt nog mv3.lrvdlinden.app).
 
 De bronbestanden staan in de repo `LRvdLinden/app.lrvdlinden.112heli`, map `mv3/` (`mv3/tools/` voor de og-afbeelding, `mv3/social/` voor de banners).
+
+## BingrTrack
+- `BingrTrack/OG/`: og:image voor https://track.bingr.online (1200×630) in NL en EN, met alt-teksten (2026-11-30). Bron: LRvdLinden/bingr-track, map `web/og/`.
