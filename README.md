@@ -172,3 +172,8 @@ Bronbestanden: app-repo `LRvdLinden/app.lrvdlinden.Splitr`, mappen `AppStore/` e
 - `Cable Maps/AppStore/`: App Store-pakket voor versie 2.0.1 (build 202), als zip en uitgepakt ernaast. Screenshot-banners in en-US voor iPhone 6.3" (1206×2622, 1179×2556) en iPad 13" (2064×2752, 2048×2732), teksten in nl-NL en en-US (naam, ondertitel, promotietekst, beschrijving, trefwoorden, Wat is nieuw, URL's), privacyteksten, App Review-notities, app-info en het nieuwe app-icoon.
 
 Het Xcode-project is in de chat als zip geleverd; er is (nog) geen app-repo.
+
+## Overstapr
+- `Overstapr/OG/`: og:image van overstapr.lrvdlinden.app (1200 × 630, alleen NL), gebruikt op home, privacy, support en 404, met een `README.md` met de alt-tekst.
+
+De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.Overstapr` (website: `og/home.png`).
