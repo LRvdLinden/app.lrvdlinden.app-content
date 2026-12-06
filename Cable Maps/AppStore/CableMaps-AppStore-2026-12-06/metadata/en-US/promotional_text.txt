@@ -1,0 +1,1 @@
+New in 2.0.1: a new icon, an animated launch screen and a settings screen of its own. Now in 10 languages.

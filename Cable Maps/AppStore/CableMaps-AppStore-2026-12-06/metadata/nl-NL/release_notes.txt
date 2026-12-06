@@ -1,0 +1,5 @@
+• Nieuw app-icoon en een geanimeerd startscherm
+• Nieuw instellingenscherm met weergave, cache wissen en de plek van de instellingenknop
+• Sneller opstarten en een duidelijke melding als je offline bent
+• Links buiten de kaart openen in je browser
+• Nu beschikbaar in 10 talen

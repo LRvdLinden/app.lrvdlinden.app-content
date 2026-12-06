@@ -1,0 +1,29 @@
+WHAT THE APP DOES
+Cable Maps shows TeleGeography's public Submarine Cable Map (submarinecablemap.com) full screen, with a native launch screen, native settings, an offline/error state and localization in 10 languages. It is for anyone interested in the undersea cables that carry the internet.
+
+HOW TO TEST
+1. Launch the app. A short animated launch screen (about 1 second) appears, then the map loads.
+2. Pan and zoom the map. Tap a cable or landing point to see its details (this part is the website).
+3. Tap the round gear button at the bottom right to open Settings.
+4. In Settings: "Reload map" reloads the map; "Clear cache" removes stored website data and loads the map fresh; "Settings button" moves the gear button (bottom right, bottom left, top right); "Appearance" switches the app's own screens between automatic, light and dark.
+5. Links in Settings: Privacy policy, Support, Rate the app (opens the App Store review page), What's new (in-app sheet), Map data: TeleGeography.
+6. To see the offline state: turn on Airplane Mode and launch the app. A "Can't load the map" message with a "Try again" button appears.
+
+DATA SOURCE
+The map is TeleGeography's public Submarine Cable Map. Cable Maps is an independent app; no affiliation with TeleGeography is implied, and the source is credited in Settings. Links that lead away from submarinecablemap.com open in the system browser.
+
+PERMISSIONS
+The app requests no permissions.
+
+ACCOUNT
+No login required.
+
+IN-APP PURCHASES
+The app contains no in-app purchases, subscriptions or ads.
+
+OTHER
+- A review request via requestReview is shown at most once a week, at the earliest 4 hours after first use, and never during the launch screen.
+- The "More apps from the developer" card in Settings opens the developer's website lrvdlinden.app.
+
+WHAT'S NEW IN 2.0.1
+New icon, animated launch screen, native settings screen, offline message with retry, and 10 languages.

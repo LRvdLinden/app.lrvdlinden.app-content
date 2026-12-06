@@ -1,0 +1,9 @@
+Privacyverklaring Cable Maps
+
+Cable Maps verzamelt zelf geen persoonsgegevens. De app heeft geen account, geen analytics, geen advertenties en volgt je niet.
+
+De app toont de website submarinecablemap.com van TeleGeography. Bij het laden van die kaart maakt je toestel rechtstreeks verbinding met de servers van TeleGeography en hun dienstverleners. Op die gegevens is het privacybeleid van TeleGeography van toepassing.
+
+De app bewaart alleen lokaal op je toestel: je instellingen (weergave, plek van de instellingenknop), de datum van eerste gebruik voor het beoordelingsverzoek, en de websitecache van de kaart. Die cache kun je wissen via Instellingen > Cache wissen.
+
+Vragen: https://lrvdlinden.app

@@ -1,0 +1,15 @@
+Cable Maps shows every submarine internet cable in the world on one map. Zoom into any region and see which cables connect which countries.
+
+• TeleGeography's Submarine Cable Map, full screen
+• Hundreds of cables and landing points, from the North Sea to the Pacific
+• Pan and zoom freely across the map
+• A clear message when you're offline, with a retry button
+• Settings: reload the map, clear the cache, move the settings button, light or dark
+• Works on iPhone and iPad, and on Mac and Apple Vision Pro as an iPad app
+• Available in 10 languages
+
+Privacy: Cable Maps collects no data itself and needs no account.
+
+The map is TeleGeography's Submarine Cable Map. Cable Maps is an independent app and is not affiliated with TeleGeography.
+
+More apps by the developer at lrvdlinden.app.

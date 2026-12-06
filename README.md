@@ -167,3 +167,8 @@ Bronbestanden van het App Store-pakket: app-repo `LRvdLinden/bingr-track` (`AppS
 - `Splitr/Socials/Splitr-Socials-2026-12-06.zip`: Instagram Reel (Nederlands, feestdagen): `reel-1080x1920.mp4` (19,5 s, 30 fps, H.264, stille audiotrack; muziek kies je zelf in Instagram), omslag `reel-cover-1080x1920.png` en `posts.md` (caption, hashtags en alt-teksten), in de stijl van de Pasr-reel. Bron: `social/splitr-reels-2026-12-06/` in de app-repo.
 
 Bronbestanden: app-repo `LRvdLinden/app.lrvdlinden.Splitr`, mappen `AppStore/` en `social/`.
+
+## Cable Maps
+- `Cable Maps/AppStore/`: App Store-pakket voor versie 2.0.1 (build 202), als zip en uitgepakt ernaast. Screenshot-banners in en-US voor iPhone 6.3" (1206×2622, 1179×2556) en iPad 13" (2064×2752, 2048×2732), teksten in nl-NL en en-US (naam, ondertitel, promotietekst, beschrijving, trefwoorden, Wat is nieuw, URL's), privacyteksten, App Review-notities, app-info en het nieuwe app-icoon.
+
+Het Xcode-project is in de chat als zip geleverd; er is (nog) geen app-repo.

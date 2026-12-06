@@ -1,0 +1,9 @@
+Cable Maps Privacy Policy
+
+Cable Maps collects no personal data itself. The app has no account, no analytics, no ads and does not track you.
+
+The app shows TeleGeography's website submarinecablemap.com. When the map loads, your device connects directly to the servers of TeleGeography and its service providers. TeleGeography's privacy policy applies to that data.
+
+The app only stores on your device: your settings (appearance, settings button position), the date of first use for the review request, and the map's website cache. You can clear that cache in Settings > Clear cache.
+
+Questions: https://lrvdlinden.app

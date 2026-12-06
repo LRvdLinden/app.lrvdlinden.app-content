@@ -1,0 +1,15 @@
+WAT DE APP DOET
+Cable Maps toont de openbare Submarine Cable Map van TeleGeography (submarinecablemap.com) op het volle scherm, met een eigen startscherm, eigen instellingen, een offline-melding en 10 talen.
+
+HOE TE TESTEN
+1. Start de app. Een kort geanimeerd startscherm (ongeveer 1 seconde), daarna laadt de kaart.
+2. Schuif en zoom op de kaart. Tik op een kabel of landingspunt voor details (dit deel is de website).
+3. Tik op de ronde tandwielknop rechtsonder voor Instellingen.
+4. Instellingen: kaart opnieuw laden, cache wissen, plek van de instellingenknop, weergave (automatisch/licht/donker).
+5. Links: privacyverklaring, support, beoordeel de app, wat is nieuw, kaartgegevens TeleGeography.
+6. Offline-melding: zet vliegtuigmodus aan en start de app.
+
+DATABRON: openbare kaart van TeleGeography, geen band met TeleGeography gesuggereerd.
+TOESTEMMINGEN: geen. ACCOUNT: geen. AANKOPEN: geen.
+OVERIG: review-verzoek hooguit wekelijks, vroegst 4 uur na eerste gebruik; "Meer apps"-kaart opent lrvdlinden.app.
+NIEUW IN 2.0.1: nieuw icoon, startscherm, instellingen, offline-melding, 10 talen.

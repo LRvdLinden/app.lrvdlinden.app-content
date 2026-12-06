@@ -1,0 +1,5 @@
+• New app icon and an animated launch screen
+• New settings screen with appearance, clear cache and settings button position
+• Faster start and a clear message when you're offline
+• Links outside the map open in your browser
+• Now available in 10 languages
