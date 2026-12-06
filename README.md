@@ -176,4 +176,4 @@ Het Xcode-project is in de chat als zip geleverd; er is (nog) geen app-repo.
 ## Overstapr
 - `Overstapr/OG/`: og:image van overstapr.lrvdlinden.app (1200 × 630, alleen NL), gebruikt op home, privacy, support en 404, met een `README.md` met de alt-tekst.
 
-De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.Overstapr` (website: `og/home.png`).
+De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.Overstapr` (map `website/`, og-bron `website/og/home.png`).
