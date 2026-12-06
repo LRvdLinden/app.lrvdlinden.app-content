@@ -164,5 +164,6 @@ Bronbestanden van het App Store-pakket: app-repo `LRvdLinden/bingr-track` (`AppS
 - `Splitr/AppStore/2026-12-05/Splitr-AppStore-2026-12-05-2.zip`: bijgewerkt volledig pakket (build 5): 8 screenshots per iPhone- en iPad-maat, met nr. 08 "Ook op je Apple Watch" (iPhone naast een Apple Watch Ultra 3), en 5 Apple Watch-schermen zonder rand in 422×514, 416×496 en 410×502 (nog te ontvangen, bon openen, afvinken, alles betaald, lege staat). Overige bestanden ongewijzigd.
 
 - `Splitr/Socials/Splitr-Socials-2026-12-05.zip`: feestdagen-campagne in het Nederlands: Instagram/Facebook 1080×1080 en 1080×1350, Story/Reels 1080×1920 en LinkedIn 1200×627 met de kop "Feestdagen eerlijk gedeeld" en "Download in de App Store", plus `posts.md` met postteksten en alt-teksten en de generator in `bron/`.
+- `Splitr/Socials/Splitr-Socials-2026-12-06.zip`: Instagram Reel (Nederlands, feestdagen): `reel-1080x1920.mp4` (19,5 s, 30 fps, H.264, stille audiotrack; muziek kies je zelf in Instagram), omslag `reel-cover-1080x1920.png` en `posts.md` (caption, hashtags en alt-teksten), in de stijl van de Pasr-reel. Bron: `social/splitr-reels-2026-12-06/` in de app-repo.
 
 Bronbestanden: app-repo `LRvdLinden/app.lrvdlinden.Splitr`, mappen `AppStore/` en `social/`.
