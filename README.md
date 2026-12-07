@@ -49,13 +49,15 @@ De bronbestanden staan in de app-repo `LRvdLinden/kidschess` (`AppStore/`, `soci
 ## VlagDagen
 - `VlagDagen/AppStore/`: App Store-pakket voor versie 2.0.1. Bevat screenshots voor iPhone 6,3" (1206 × 2622) en iPad 13" (2064 × 2752), promobanners (5244 × 2950, 3840 × 1646, 3840 × 2560 en 1920 × 1280), het app-icoon, de App Store-teksten (NL) en de changelog.
 - `VlagDagen/Socials/`: banners (Instagram/Facebook-post 1:1 en 4:5, story/reels, Facebook- en LinkedIn-cover) en de OG-afbeelding voor vlagdagen.nl, met postteksten en alt-teksten (NL).
+- `VlagDagen/OG/`: OG-afbeeldingen van de nieuwe website vlagdagen.nl per datum (`VlagDagen-OG-<datum>.zip`). `2026-12-07`: homepage, Nederlands (`home-nl.png`, 1200 × 630), met README (pagina, taal, alt-tekst).
 
-De bronbestanden staan in de app-repo `LRvdLinden/nl.lrvdlinden.vlagdagen` (`AppStore/` en `social/`).
+De bronbestanden staan in de app-repo `LRvdLinden/nl.lrvdlinden.vlagdagen` (`AppStore/`, `social/` en `website/`).
 
 ## VlagDagen BE
 - `VlagDagen BE/AppStore/2026-12-07/`: App Store-pakket voor versie 2.0.0 (build 103), als zip en uitgepakt. Bevat screenshots in het Nederlands voor iPhone 6,3" (1206 × 2622) en 6,1" (1179 × 2556) en iPad 13" (2064 × 2752), 8 per toestel. Verder de header- en zoekresultaatbeelden, de teksten in het Nederlands, Frans en Engels, app-info, privacyteksten en de App Review-notities.
+- `VlagDagen BE/OG/`: OG-afbeeldingen van de website vlagdagen.be per datum (`VlagDagenBE-OG-<datum>.zip`). `2026-12-07`: homepage in het Nederlands (`home-nl.png`, voor /) en het Frans (`home-fr.png`, voor /fr/), 1200 × 630, met README.
 
-De bronbestanden staan in de app-repo `LRvdLinden/nl.lrvdlinden.vlagdagen`, map `BE/` (`BE/AppStore/` en `BE/scripts/`).
+De bronbestanden staan in de app-repo `LRvdLinden/nl.lrvdlinden.vlagdagen`, map `BE/` (`BE/AppStore/` en `BE/scripts/`); de website-bronnen staan in `website/`.
 
 ## DevTools
 - `DevTools/AppStore/`: App Store-pakketten per datummap (zip en uitgepakt). `2026-11-28` is versie 1.0.3: gerebrand in de platte kleuren van het nieuwe app-icoon (lichte achtergrond, icoonlagen, blauw accent, nieuw logo). Het bevat screenshots voor iPhone 6.9" en 6.3", iPad 13", Mac (2880×1800 en 1280×800) en Apple Watch (Ultra en Series), de productpagina-beelden, promobeelden, teksten in `metadata/`, review-notities, README en CHANGELOG. `2026-11-09` is versie 1.0.2 (build 23) in de oude, donkere stijl.
