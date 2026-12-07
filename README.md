@@ -52,6 +52,11 @@ De bronbestanden staan in de app-repo `LRvdLinden/kidschess` (`AppStore/`, `soci
 
 De bronbestanden staan in de app-repo `LRvdLinden/nl.lrvdlinden.vlagdagen` (`AppStore/` en `social/`).
 
+## VlagDagen BE
+- `VlagDagen BE/AppStore/2026-12-07/`: App Store-pakket voor versie 2.0.0 (build 103), als zip en uitgepakt. Bevat screenshots in het Nederlands voor iPhone 6,3" (1206 × 2622) en 6,1" (1179 × 2556) en iPad 13" (2064 × 2752), 8 per toestel. Verder de header- en zoekresultaatbeelden, de teksten in het Nederlands, Frans en Engels, app-info, privacyteksten en de App Review-notities.
+
+De bronbestanden staan in de app-repo `LRvdLinden/nl.lrvdlinden.vlagdagen`, map `BE/` (`BE/AppStore/` en `BE/scripts/`).
+
 ## DevTools
 - `DevTools/AppStore/`: App Store-pakketten per datummap (zip en uitgepakt). `2026-11-28` is versie 1.0.3: gerebrand in de platte kleuren van het nieuwe app-icoon (lichte achtergrond, icoonlagen, blauw accent, nieuw logo). Het bevat screenshots voor iPhone 6.9" en 6.3", iPad 13", Mac (2880×1800 en 1280×800) en Apple Watch (Ultra en Series), de productpagina-beelden, promobeelden, teksten in `metadata/`, review-notities, README en CHANGELOG. `2026-11-09` is versie 1.0.2 (build 23) in de oude, donkere stijl.
 - `DevTools/Socials/`: banners in NL en EN voor Instagram/Facebook (post 1:1 en 4:5) en story/reels, in drie onderwerpen (overzicht, statistieken, reviews), plus de Homey-forumbanner. Per taal een `posts.md` met postteksten en alt-teksten.
