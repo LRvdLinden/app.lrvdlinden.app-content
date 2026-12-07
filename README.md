@@ -95,6 +95,9 @@ De bronbestanden staan in de app-repo `LRvdLinden/nl.lrvdlinden.liftr` (`AppStor
 
 De bronbestanden staan in de app-repo `LRvdLinden/iptv-ios-appletv` (`AppStore/` en `social/`).
 
+## Jigglr
+- `Jigglr/OG/`: OG-afbeeldingen van de website jigglr.lrvdlinden.app per datum (`Jigglr-OG-<datum>.zip`). `2026-12-07`: homepage in het Nederlands (`home-nl.png`, voor / en de NL-subpagina's) en het Engels (`home-en.png`, voor /en/), 1200 × 630, met README (pagina, taal, alt-tekst). Bron: de website van Jigglr (map `og/` in de website-ZIP; de site staat niet in een repo).
+
 ## PixelForges
 - `PixelForges/OG/`: OG-afbeelding van pixelforges.nl (NL, 1200×630), gebruikt op de homepage en de privacypagina, met een README per afbeelding (pagina, taal, formaat, alt-tekst).
 - `PixelForges/Socials/`: banners in de PixelForges-huisstijl (NL): Instagram/Facebook-post 1:1, portfolio- en prijzen-post 4:5, story/reels, Facebook-omslag, LinkedIn-bedrijfsbanner en persoonlijke achtergrond, X-header, profielfoto's, webbanners (728×90, 970×250, 300×250, 160×600), presentatiedia 1920×1080, e-mailhandtekening en logo's, met `posts.md` met postteksten en alt-teksten. De kleinere formaten ook in `2x/`.
