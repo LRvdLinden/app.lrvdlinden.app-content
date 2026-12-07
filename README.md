@@ -97,6 +97,8 @@ De bronbestanden staan in de app-repo `LRvdLinden/iptv-ios-appletv` (`AppStore/`
 
 ## Jigglr
 - `Jigglr/OG/`: OG-afbeeldingen van de website jigglr.lrvdlinden.app per datum (`Jigglr-OG-<datum>.zip`). `2026-12-07`: homepage in het Nederlands (`home-nl.png`, voor / en de NL-subpagina's) en het Engels (`home-en.png`, voor /en/), 1200 × 630, met README (pagina, taal, alt-tekst). Bron: de website van Jigglr (map `og/` in de website-ZIP; de site staat niet in een repo).
+- `Jigglr/AppStore/2026-12-07/`: Mac App Store-pakket voor 1.0.0 (1), `Jigglr-AppStore-2026-12-07.zip` plus uitgepakt in `Jigglr-AppStore-2026-12-07/`: 6 Mac-screenshots 2880×1800 per taal (nl-NL en en-US, de app is tweetalig) in een MacBook-mockup, header- en zoekresultaatbeelden (5244×2950, 3840×1646, 3840×2560, 1920×1280), teksten NL en EN in `metadata/` (naam Jigglr: Mouse Mover), privacytekst, review-notities (Engels met Nederlandse kopie; Apple ID en telefoon nog TODO) en `app-info.md`. Schermen nagebouwd uit de SwiftUI-code (Playwright). Bron: `AppStore/` in LRvdLinden/jigglr.lrvdlinden.app.
+- `Jigglr/MicrosoftStore/2026-12-07/`: Microsoft Store-pakket voor Jigglr: Mouse Mover (Store ID 9N398BQ3X4MV, uitgever Appster.nu), `Jigglr-MicrosoftStore-2026-12-07.zip` plus uitgepakt: listingteksten NL en EN, aanvullende velden en bijschriften, 5 screenshots 3840×2160 per taal, box art 1:1, Store-logo 300×300, poster art 2:3 (per taal) en super hero art 16:9. Schermen nagebouwd uit de WinForms-code. Bron: `MicrosoftStore/` in LRvdLinden/jigglr.lrvdlinden.app.
 
 ## PixelForges
 - `PixelForges/OG/`: OG-afbeelding van pixelforges.nl (NL, 1200×630), gebruikt op de homepage en de privacypagina, met een README per afbeelding (pagina, taal, formaat, alt-tekst).
