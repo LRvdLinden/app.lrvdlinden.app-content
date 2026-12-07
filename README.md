@@ -190,3 +190,6 @@ Het Xcode-project is in de chat als zip geleverd; er is (nog) geen app-repo.
 - `Overstapr/OG/`: og:image van overstapr.lrvdlinden.app (1200 × 630, alleen NL), gebruikt op home, privacy, support en 404, met een `README.md` met de alt-tekst.
 
 De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.Overstapr` (map `website/`, og-bron `website/og/home.png`).
+
+## ShotKit
+- `ShotKit/AppStore/2026-12-07/`: Mac App Store-pakket voor 1.0.0 (1), `ShotKit-AppStore-2026-12-07.zip` plus uitgepakt in `ShotKit-AppStore-2026-12-07/`: 6 Mac-screenshots 2880×1800 per taal (nl-NL en en-US; de app ondersteunt 10 talen) in een MacBook-mockup, header- en zoekresultaatbeelden (5244×2950, 3840×1646, 3840×2560, 1920×1280), teksten NL en EN in `metadata/` (naam ShotKit: Screenshot & Markup), privacytekst, review-notities (Engels met Nederlandse kopie; Apple ID en telefoon nog TODO) en `app-info.md`. Schermen nagebouwd uit de SwiftUI-code (Playwright). Bron: `AppStore/` en `tools/appstore/render.py` in LRvdLinden/app.lrvdlinden.shotKit.
