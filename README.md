@@ -198,3 +198,6 @@ De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.Overstapr` (map
 
 ## ShotKit
 - `ShotKit/AppStore/2026-12-07/`: Mac App Store-pakket voor 1.0.0 (1), `ShotKit-AppStore-2026-12-07.zip` plus uitgepakt in `ShotKit-AppStore-2026-12-07/`: 6 Mac-screenshots 2880×1800 per taal (nl-NL en en-US; de app ondersteunt 10 talen) in een MacBook-mockup, header- en zoekresultaatbeelden (5244×2950, 3840×1646, 3840×2560, 1920×1280), teksten NL en EN in `metadata/` (naam ShotKit: Screenshot & Markup), privacytekst, review-notities (Engels met Nederlandse kopie; Apple ID en telefoon nog TODO) en `app-info.md`. Schermen nagebouwd uit de SwiftUI-code (Playwright). Bron: `AppStore/` en `tools/appstore/render.py` in LRvdLinden/app.lrvdlinden.shotKit.
+
+## Docr
+- `Docr/OG/`: og:images van de website docr.lrvdlinden.app per datum (`Docr-OG-<datum>.zip`, zip én uitgepakte map). `2026-12-09`: home, support en privacy, 1200 × 630, in het Nederlands (in gebruik op de site) en het Engels (voor eigen gebruik), met README (pagina, taal, alt-tekst). Bron: map `og/` in de website-ZIP van Docr (de site staat niet in een repo; de app staat in `LRvdLinden/app.lrvdlinden.docr`).
