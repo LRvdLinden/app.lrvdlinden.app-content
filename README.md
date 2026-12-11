@@ -203,3 +203,10 @@ De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.Overstapr` (map
 ## Docr
 - `Docr/AppStore/2026-12-09/`: App Store-pakket voor 1.0.0 (build 2), `Docr-AppStore-2026-12-09.zip` plus uitgepakt in `Docr-AppStore-2026-12-09/`: screenshots in nl-NL en en-US voor iPhone 6.3" (1206×2622) en 6.1" (1179×2556), 6 per taal, en iPad 13" (2064×2752) en 12.9" (2048×2732), 4 per taal, met kop en toestel op blauw; header- en zoekresultaatbeelden per taal; teksten NL en EN (naam Docr: Scanner & PDF), privacytekst, review-notities (Engels met Nederlandse kopie; telefoon en e-mail TODO) en `app-info.md`. Schermen nagebouwd uit de SwiftUI-code (Playwright). Bron: `AppStore/` en `tools/appstore/docr_shots.py` in LRvdLinden/app.lrvdlinden.docr.
 - `Docr/OG/`: og:images van de website docr.lrvdlinden.app per datum (`Docr-OG-<datum>.zip`, zip én uitgepakte map). `2026-12-09`: home, support en privacy, 1200 × 630, in het Nederlands (voor `/`, `/support/`, `/privacy/`) en het Engels (voor de Engelse versie onder `/en/`), met README (pagina, taal, alt-tekst). Bron: map `og/` in de website-ZIP van Docr (de site staat niet in een repo; de app staat in `LRvdLinden/app.lrvdlinden.docr`).
+
+## Standr
+- `Standr/Socials/`: banners en postteksten voor Instagram/Facebook (post en story), met alt-teksten.
+  2026-12-11: `Standr-Socials-2026-12-11.zip` plus dezelfde bestanden uitgepakt in de map `Standr-Socials-2026-12-11/` (alleen Nederlands, algemene promotie van de app en standr.lrvdlinden.app): Instagram/Facebook-post 1080×1080 en 1080×1350 en story/reels 1080×1920, met `posts.md` (postteksten en alt-teksten) en de HTML-bronnen in `nl/bron/`. Bron: `social/standr-2026-12-11/` in LRvdLinden/app.lrvdlinden.standr.
+
+De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.standr` (`social/`).
+
