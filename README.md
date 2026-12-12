@@ -210,8 +210,8 @@ De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.Overstapr` (map
   2026-12-12 (2): `Standr-AppStore-2026-12-12-2.zip`: dezelfde inhoud plus marketingbeelden (Header 5244×2950 en 3840×1646, Search Results 5244×2950, 3840×2560 en 1920×1280) en app-previews (iPhone 886×1920 en iPad 1200×1600, 21,5 s, met posterframe).
 - `Standr/Socials/`: banners en postteksten voor Instagram/Facebook (post en story), met alt-teksten.
   2026-12-11: `Standr-Socials-2026-12-11.zip` plus dezelfde bestanden uitgepakt in de map `Standr-Socials-2026-12-11/` (alleen Nederlands, algemene promotie van de app en standr.lrvdlinden.app): Instagram/Facebook-post 1080×1080 en 1080×1350 en story/reels 1080×1920, met `posts.md` (postteksten en alt-teksten) en de HTML-bronnen in `nl/bron/`. Bron: `social/standr-2026-12-11/` in LRvdLinden/app.lrvdlinden.standr.
-
   2026-12-12: `Standr-Socials-2026-12-12.zip`: vierkante reel 1080×1080 (19 s, MP4 met stille audio) plus dezelfde animatie als GIF (600×600, 15 fps) en omslag, met `posts.md` (caption, hashtags, alt-tekst) en de HTML-bron. Bron: `social/standr-reel-2026-12-12/` in LRvdLinden/app.lrvdlinden.standr.
+  2026-12-12 (2): `Standr-Socials-2026-12-12-2.zip`: dezelfde map plus de gewone reel 1080×1920 (9:16, 19 s), GIF 540×960 en omslag 1080×1920.
 - `Standr/OG/`: OG-afbeelding van standr.lrvdlinden.app per datum (zip én uitgepakte map), Nederlands.
   2026-12-11: `Standr-OG-2026-12-11.zip` plus de map `Standr-OG-2026-12-11/`: `home-nl.png` (1200×630, homepage; ook gebruikt door /android/, /support/ en /privacy/), met `README.md` (pagina, taal, formaat, alt-tekst). Bron: de website-generator van standr.lrvdlinden.app (`gen/build.py`), gepubliceerd als `/og/home.png`.
 
