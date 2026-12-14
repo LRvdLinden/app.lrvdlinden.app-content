@@ -38,6 +38,7 @@ De bronbestanden staan in de app-repo `LRvdLinden/p2000-apeldoorn` (branch `a-al
 - `Weekdot/Homey/`: Store-assets van de Homey-app `nl.lrvdlinden.weekdot` 1.0.2: icon.svg, app-afbeeldingen small/large/xlarge, previews van de 7 widgets (licht en donker), de forumbanner en het forumtopic met de changelog.
 
 - `Weekdot/AppStore/Weekdot-AppStore-iPhoneDuo-2026-11-20.zip`: 8 iPhone Duo-screenshots (binnenscherm 2007×2853, staand) in NL en EN, gemaakt met `appstore/tools/duo.js` op basis van de iPad-opnames (zelfde regular-indeling), voor versie 1.0.5.
+- `Weekdot/AppStore/Weekdot-AppStore-2026-12-14-{NL,EN-US,EN-GB}.zip`: volledig App Store-pakket voor versie 1.1.1 (build 109), per taal vanwege de limiet van 100 MB. Zelfde screenshots als 2026-11-09 (iPhone, iPad, Mac, Apple Watch) plus de iPhone Duo-schermen (NL en EN-US), met nieuwe teksten: beschrijving (maandpaneel, dagvolgorde, Siri, Live Activity, Bedieningspaneel, Focus, menubalk, pdf, Homey), Wat is nieuw voor 1.1.1 en de notities voor App Review (EN, met NL-vertaling).
 
 De bronbestanden staan in de app-repo `LRvdLinden/weekdot` (`appstore/`, `social/`, `website/og/` en `nl.lrvdlinden.weekdot/`).
 
