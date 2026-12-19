@@ -208,6 +208,7 @@ De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.Overstapr` (map
 ## BackupTools
 - `BackupTools/OG/`: OG-afbeeldingen van backuptools.lrvdlinden.app per datum (`BackupTools-OG-<datum>.zip`). `2026-12-19`: homepage in het Engels (`home-en.jpg`, og:image voor / en /privacy/) en het Nederlands (`home-nl.jpg`, voor Nederlandse socials), 1200 × 630, met README (pagina, taal, alt-tekst). Bron: `website/_src/og/` in LRvdLinden/app.lrvdlinden.backuptools, gepubliceerd in `website/og/`.
   De set `2026-12-19-2` is in lichte modus (huisstijl van het handboek).
+  De set `2026-12-19-3` toont het nieuwe Overzicht-dashboard (0.2.1).
 
 ## Standr
 - `Standr/AppStore/`: App Store-pakket 1.0.0 (build 1), `Standr-AppStore-2026-12-11.zip`: screenshots alleen nl-NL (de app is alleen Nederlands), 6 per toestel voor iPhone 6,3" (1206×2622), 6,1" (1179×2556) en iPad 13" (2064×2752), plus 2 Apple Watch-schermen (422×514 en 416×496, zonder kader); teksten nl-NL en en-US (fastlane-mappen), privacyverklaring NL/EN, App Review-notities (EN, met NL-referentie), app-info met App Privacy (Data Not Collected) en toegankelijkheid. Screenshots nagebouwd uit de SwiftUI-code (Playwright). Bron: `AppStore/` in LRvdLinden/app.lrvdlinden.standr.
