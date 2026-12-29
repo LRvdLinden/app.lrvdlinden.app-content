@@ -1,0 +1,115 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#050505;color:#fff;font-family:Inter,sans-serif}
+#root{position:absolute;inset:0;overflow:hidden;background:#050505}
+.bg{position:absolute;inset:-200px;will-change:transform}
+.abs{position:absolute;will-change:transform,opacity}
+h1,h2{font-family:'Inter Display',Inter;font-weight:900;letter-spacing:-.02em;line-height:1.02}
+.red{color:#E50914}
+.pill{display:inline-flex;align-items:center;gap:14px;border-radius:999px;font-weight:800;white-space:nowrap}
+.sc{position:absolute;inset:0;overflow:hidden}
+.phone{position:absolute;width:667px;height:1404px;filter:drop-shadow(0 40px 70px rgba(0,0,0,.75))}
+.word{font-family:'Inter Display',Inter;font-weight:900;letter-spacing:-.01em;position:relative;line-height:1}
+.word:after{content:"";position:absolute;left:0;right:0;bottom:-.14em;height:.09em;background:#E50914;border-radius:9px}
+.kick{font-size:48px;font-weight:800;letter-spacing:.02em;color:#ff4a52}
+.tile{position:absolute;width:150px;height:150px;border-radius:34px;display:flex;align-items:center;justify-content:center}
+.card{position:absolute;background:#141416;border:2px solid rgba(255,255,255,.08);border-radius:40px;box-shadow:0 40px 90px rgba(0,0,0,.6)}
+.row{display:flex;align-items:center;gap:28px;height:116px;padding:0 36px;border-bottom:2px solid rgba(255,255,255,.07);font-size:48px;font-weight:700}
+.tv{position:absolute;border-radius:26px;overflow:hidden;border:10px solid #1b1b1d;box-shadow:0 40px 90px rgba(0,0,0,.7)}
+.tv img{display:block;width:100%}
+
+.col{position:absolute;top:0;width:330px}
+.col img{display:block;width:330px;height:495px;object-fit:cover;border-radius:22px;margin-bottom:26px;box-shadow:0 20px 50px rgba(0,0,0,.6)}
+</style></head><body><div id="root">
+<div class="bg" id="bg"></div>
+<div class="sc" id="s1">
+  <div class="abs" id="wall" style="left:-90px;top:-300px;width:1500px;height:2500px;transform:rotate(-10deg)"></div>
+  <div class="abs" style="left:0;top:0;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(5,5,5,.55) 0%,rgba(5,5,5,0) 28%,rgba(5,5,5,0) 48%,rgba(5,5,5,.94) 78%)"></div>
+  <div class="abs" id="h1" style="left:60px;right:60px;top:1150px;text-align:center"><h1 style="font-size:128px">Your IPTV.<br><span class="red">Real covers.</span></h1></div>
+</div>
+<div class="sc" id="s2">
+  <div class="abs" id="s2t" style="left:64px;top:270px;width:820px"><div class="kick">BINGR</div><h2 style="font-size:100px;margin-top:14px">Looks like<br>a streaming<br>service.</h2></div>
+  <img class="phone abs" id="s2b" src="assets/ph_cat.png" style="left:60px;top:1000px">
+  <img class="phone abs" id="s2a" src="assets/ph_home.png" style="left:380px;top:900px">
+</div>
+<div class="sc" id="s3">
+  <div class="abs" id="s3t" style="left:64px;top:270px;width:900px"><div class="kick">LIVE TV</div><h2 style="font-size:100px;margin-top:14px">A TV guide<br>with live<br>preview.</h2></div>
+  <img class="phone abs" id="s3p" src="assets/ph_guide.png" style="left:300px;top:880px">
+  <div class="abs pill" id="s3c1" style="left:60px;top:1130px;background:#E50914;font-size:52px;padding:22px 40px">LIVE now</div>
+  <div class="abs pill" id="s3c2" style="left:60px;top:1290px;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.25);font-size:48px;padding:20px 38px">Watch right away</div>
+</div>
+<div class="sc" id="s4">
+  <div class="abs" id="s4t" style="left:64px;top:270px;width:950px"><div class="kick">ONE APP</div><h2 style="font-size:104px;margin-top:14px">On every<br>screen you own.</h2></div>
+  <div class="tv abs" id="s4tv" style="left:30px;top:640px;width:820px;height:486px"><img src="assets/tv_guide.jpg"></div>
+  <div class="tv abs" id="s4mac" style="left:330px;top:810px;width:720px;height:450px;border-radius:18px"><img src="assets/mac_home.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+  <div id="chips"></div>
+</div>
+<div class="sc" id="s5">
+  <img class="abs" id="s5i" src="assets/icon.png" style="left:380px;top:300px;width:320px;height:320px;border-radius:72px;box-shadow:0 40px 100px rgba(229,9,20,.5)">
+  <div class="abs" id="s5w" style="left:0;width:1080px;top:700px;text-align:center"><span class="word" style="font-size:150px">BINGR</span></div>
+  <div class="abs" id="s5h" style="left:60px;right:60px;top:905px;text-align:center"><h2 style="font-size:84px">All your IPTV.<br>One place.</h2></div>
+  <div class="abs" id="s5u" style="left:0;width:1080px;top:1130px;text-align:center"><span class="pill" style="background:#E50914;font-size:76px;padding:26px 64px">bingr.online</span></div>
+  <div class="abs" id="s5s" style="left:0;width:1080px;top:1280px;text-align:center"><span class="pill" style="background:#fff;color:#000;font-size:50px;padding:20px 46px">Download on the App Store</span></div>
+  <div class="abs" id="s5a" style="left:0;width:1080px;top:1390px;text-align:center;font-size:46px;font-weight:700;color:#c9c9cd">Android APK: bingr.online/apk</div>
+</div>
+<div class="abs" id="wipe" style="left:0;top:0;width:1300px;height:1920px;background:#E50914;transform:translateX(-1400px) skewX(-12deg)"></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const seg=(t,a,b)=>cl((t-a)/(b-a));
+const oc=x=>1-Math.pow(1-x,3), oe=x=>x>=1?1:1-Math.pow(2,-10*x), io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const bo=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const CUTS=[0,4,8,11.5,14.5,18];
+const ids=['s1','s2','s3','s4','s5'];
+const order=[[1,2,3,4,5,6,7,8,9,1],[4,5,6,7,8,9,1,2,3,4],[2,3,4,5,6,7,8,9,1,2]];
+let wh='';order.forEach((c,ci)=>{wh+=`<div class="col" id="col${ci}" style="left:${ci*372+30}px">`+c.map(n=>`<img src="assets/p${n}.jpg">`).join('')+`</div>`});
+$('wall').innerHTML=wh;
+const dev=['iPhone','iPad','Apple TV','Mac','Android','Windows','Web'];
+let dh='';dev.forEach((d,i)=>{dh+=`<div class="pill" id="c${i}" style="background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25);font-size:48px;padding:16px 32px">${d}</div>`});
+$('chips').style.cssText='position:absolute;left:60px;right:60px;top:1340px;display:flex;flex-wrap:wrap;gap:20px';
+$('chips').innerHTML=dh;
+function set(el,tr,op){el.style.transform=tr;if(op!==undefined)el.style.opacity=op}
+function render(t){
+ let cur=0;for(let i=0;i<5;i++){if(t>=CUTS[i]&&t<CUTS[i+1])cur=i}
+ ids.forEach((id,i)=>{$(id).style.display=(i===cur)?'block':'none'});
+ const bg=$('bg');bg.style.background=`radial-gradient(ellipse 60% 45% at ${75+10*Math.sin(t*.6)}% ${18+4*Math.cos(t*.5)}%,rgba(229,9,20,.38),transparent 70%),radial-gradient(ellipse 70% 50% at ${15+8*Math.cos(t*.4)}% 92%,rgba(0,120,140,.32),transparent 70%)`;
+ const lt=t-CUTS[cur];
+ if(cur===0){
+  const sp=[1,-1,1];
+  for(let i=0;i<3;i++){const dir=(i==1)?1:-1;const base=(i==1)?-1500:0;set($("col"+i),`translateY(${base+dir*lt*110}px)`)}
+  const a=oe(seg(lt,.4,1.1));set($('h1'),`translate(0,${(1-a)*120}px)`,a);
+  const z=1+lt*.012;$('wall').style.transform=`rotate(-10deg) scale(${z})`;
+ }
+ if(cur===1){
+  const a=oe(seg(lt,0,.7));set($('s2t'),`translate(${(1-a)*-300}px,0)`,a);
+  const p=oe(seg(lt,.1,1.0));const z=lt*14;
+  set($('s2a'),`translate(0,${(1-p)*1100-z}px) rotate(${4-p*4+lt*.4}deg) scale(${1+lt*.01})`,1);
+  const q=oe(seg(lt,.4,1.3));set($('s2b'),`translate(${(1-q)*-500}px,${(1-q)*700-z*.5}px) rotate(${-6+lt*.5}deg) scale(.9)`,q*.9);
+ }
+ if(cur===2){
+  const a=oe(seg(lt,0,.6));set($('s3t'),`translate(${(1-a)*-300}px,0)`,a);
+  const p=oe(seg(lt,.1,1));set($('s3p'),`translate(${(1-p)*500}px,${(1-p)*900-lt*16}px) rotate(${(1-p)*8-2}deg) scale(${1+lt*.01})`,1);
+  const c1=bo(seg(lt,.9,1.4));set($('s3c1'),`scale(${c1}) translate(0,${Math.sin(lt*4)*6}px)`,seg(lt,.9,1.1));
+  const c2=bo(seg(lt,1.4,1.9));set($('s3c2'),`scale(${c2})`,seg(lt,1.4,1.6));
+ }
+ if(cur===3){
+  const a=oe(seg(lt,0,.6));set($('s4t'),`translate(${(1-a)*-300}px,0)`,a);
+  const tv=oe(seg(lt,.2,1));set($('s4tv'),`translate(${(1-tv)*-900}px,0) rotate(${-3+lt*.4}deg)`,tv);
+  const m=oe(seg(lt,.5,1.3));set($('s4mac'),`translate(${(1-m)*900}px,${-lt*6}px) rotate(${3-lt*.3}deg)`,m);
+  dev.forEach((d,i)=>{const e=$('c'+i);const s=bo(seg(lt,1.0+i*.1,1.4+i*.1));set(e,`scale(${s})`,seg(lt,1.0+i*.1,1.1+i*.1))});
+ }
+ if(cur===4){
+  const i=bo(seg(lt,0,.6));set($('s5i'),`scale(${i}) translate(0,${Math.sin(lt*3)*6}px)`,seg(lt,0,.2));
+  const w=oe(seg(lt,.3,.8));set($('s5w'),`translate(0,${(1-w)*60}px)`,w);
+  const h=oe(seg(lt,.6,1.1));set($('s5h'),`translate(0,${(1-h)*60}px)`,h);
+  const u=bo(seg(lt,.9,1.4));set($('s5u'),`scale(${u})`,seg(lt,.9,1.1));
+  const s=oe(seg(lt,1.3,1.8));set($('s5s'),`translate(0,${(1-s)*60}px)`,s);
+  const an=oe(seg(lt,1.6,2.1));set($('s5a'),`translate(0,${(1-an)*40}px)`,an);
+ }
+ let wx=-1500;
+ for(let k=1;k<5;k++){const d=t-CUTS[k];if(d>-.2&&d<.25){const p=(d+.2)/.45;wx=-1500+(p<.5?io(p*2)*1500:1500+io((p-.5)*2)*1500);break}}
+ set($('wipe'),`translateX(${wx}px) skewX(-12deg)`);
+}
+window.render=render;
+</script></body></html>

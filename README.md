@@ -98,6 +98,7 @@ De bronbestanden staan in de app-repo `LRvdLinden/nl.lrvdlinden.liftr` (`AppStor
 - `Bingr/Ads/`: advertentie-GIFs (Engels, lus van 12 s, met het Bingr-woordmerk en schuin schuivende posters). 2026-12-11: `Bingr-Ads-2026-12-11.zip` plus dezelfde bestanden uitgepakt in de map `Bingr-Ads-2026-12-11/`: `bingr-ad-1200x300.gif` en `bingr-ad-1200x200.gif`, met `README.md`.
 - `Bingr/Socials/`: banners voor algemene promotie (Instagram/Facebook post 1:1 en 4:5, story/reels, Facebook- en LinkedIn-cover) in NL en EN, met postteksten en alt-teksten.
   2026-11-29: Instagram Reel in het Engels (`Bingr-Reel-2026-11-29`: geanimeerde mp4 1080×1920 van 30 s met zelfgemaakte beat, reel-cover 9:16 en 4:5, `reel-posts.md` met caption, hashtags, alt-tekst en shotlist, en de bron in `bron/`), over versie 1.1.3 (Catch-up, nieuwe afleveringen, alle servers in één lijst, Premium).
+  2026-12-29: Instagram Reel in het Engels met echte covers (`Bingr-Reel-2026-12-29`: mp4 1080×1920 van 18 s met zelfgemaakte beat, omslag 9:16, `reel-posts.md` met caption, alt-tekst en shotlist, bron in `bron/`), plus dezelfde map als zip.
 
 De bronbestanden staan in de app-repo `LRvdLinden/iptv-ios-appletv` (`AppStore/` en `social/`).
 
