@@ -112,6 +112,7 @@ De bronbestanden staan in de app-repo `LRvdLinden/iptv-ios-appletv` (`AppStore/`
 - `PixelForges/OG/`: OG-afbeelding van pixelforges.nl (NL, 1200×630), gebruikt op de homepage en de privacypagina, met een README per afbeelding (pagina, taal, formaat, alt-tekst).
 - `PixelForges/Socials/`: banners in de PixelForges-huisstijl (NL): Instagram/Facebook-post 1:1, portfolio- en prijzen-post 4:5, story/reels, Facebook-omslag, LinkedIn-bedrijfsbanner en persoonlijke achtergrond, X-header, profielfoto's, webbanners (728×90, 970×250, 300×250, 160×600), presentatiedia 1920×1080, e-mailhandtekening en logo's, met `posts.md` met postteksten en alt-teksten. De kleinere formaten ook in `2x/`.
 - `PixelForges/Socials/2026-12-08/`: YouTube-set (NL): kanaalbanner 2560×1440 (veilige zone 1546×423), profielfoto 800×800, transparant video-watermerk 150×150 en een thumbnail-sjabloon 1280×720 (voorbeeld en lege achtergrond), met `posts.md` met kanaalbeschrijving, alt-teksten en uploadtips.
+- `PixelForges/Socials/2026-12-29/`: Instagram-reel "Wij bouwen" (NL, 1080×1920, 14 s) met bronbestanden en `posts.md` met postteksten en alt-tekst.
 
 De bronbestanden staan in de site-repo `LRvdLinden/pixelforges` (`brand/templates/`, `brand/render.py`, `brand/render_youtube.py`, `social/` en `site/og.png`).
 
