@@ -1,0 +1,33 @@
+(Nederlandse kopie ter informatie, niet uploaden)
+
+WAT DE APP DOET
+Laadvrij laat zien of een openbare laadpaal in Nederland vrij is en stuurt een melding als er een plek vrijkomt. De app is alleen in het Nederlands.
+
+TESTEN
+Inloggen is niet nodig. Alle laadpalen staan in Nederland.
+1. Open de app en tik twee keer op "Verder". Kies op het laatste scherm "Nu niet" of "Gebruik mijn locatie".
+2. Het tabblad Kaart opent. Buiten Nederland staan er bij je eigen locatie geen palen. Typ "Klompstraat 44 Apeldoorn" en tik op een resultaat.
+3. Tik op een pin en trek de kaart omhoog voor drukte, kosten, aansluitingen en de omgeving.
+4. Tik op het hartje om er je vaste paal van te maken. Hij staat dan bij Mijn paal, in de widget en op de Apple Watch.
+5. Tik op "Prijzen" voor de prijs per kWh. Rechts staan filters, alleen vrij, satelliet, 3D en mijn locatie.
+6. Meldingen testen: open een paal die bezet is, tik op "Waarschuw mij" en sta meldingen toe. De Live Activity start. De melding komt als er echt een plek vrijkomt; dat kan minuten tot uren duren.
+7. Bij Meldingen stel je soorten, dagen en tijden in.
+8. Bij Instellingen staan laadpassen, weergave, privacyverklaring en support.
+
+LEGE SCHERMEN DIE KLOPPEN
+Uitgezoomd vraagt de kaart om in te zoomen. Buiten Nederland staan er geen palen. De verwachte drukte meten we zelf vanaf de lancering, dus die is eerst leeg. Niet elke aanbieder geeft een prijs door.
+
+BRON
+Open data van NDW. De app is onafhankelijk. Kaart, zoeken, routes en Rondkijken komen van Apple.
+
+TOESTEMMINGEN
+Locatie alleen tijdens gebruik; zonder locatie werkt alles via zoeken. Meldingen pas als iemand er een aanzet.
+
+PUSH, LIVE ACTIVITY EN TIJDGEVOELIG
+De server kijkt elke minuut. De melding "plek vrij" is tijdgevoelig, omdat de gebruiker erom vroeg en een plek zo weer bezet kan zijn. Een Live Activity stopt na hooguit 8 uur. Geen reclame; wel kan er een melding komen over een nieuwe versie.
+
+AANKOPEN
+Geen aankopen, abonnementen of reclame. De app start geen laadsessies en verwerkt geen betalingen.
+
+OVERIG
+Navigeren opent Apple Kaarten of Google Maps. Het beoordelingsverzoek komt op zijn vroegst na 4 uur en hooguit wekelijks. In Instellingen staat een kaart met een link naar lrvdlinden.app.

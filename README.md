@@ -228,5 +228,7 @@ De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.Overstapr` (map
 De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.standr` (`social/`); de website wordt als ZIP met een `/web`-map opgeleverd.
 
 ## Laadvrij
+- `Laadvrij/AppStore/`: App Store-pakketten (zip én uitgepakte map).
+  2026-12-29: versie 1.0.0 (build 2). Screenshots alleen in het Nederlands (de app is Nederlandstalig) voor iPhone 6,3" (1206×2622), 6,1" (1179×2556), iPad 13" (2064×2752) en Apple Watch (416×496), gemaakt van echte simulatoropnames; productpagina-beelden (header en zoekresultaten); teksten NL en EN; privacy, app-info en review-notities. Bron: `AppStore/` in LRvdLinden/app.lrvdlinden.laadvrij.
 - `Laadvrij/OG/`: OG-afbeeldingen van laadvrij.lrvdlinden.app per datum (zip én uitgepakte map).
   2026-12-29: homepage, Android, support en privacy, alleen Nederlands, 1200×630. Bron: `tools/og.py` in LRvdLinden/app.lrvdlinden.laadvrij, gepubliceerd in `website/og/`.

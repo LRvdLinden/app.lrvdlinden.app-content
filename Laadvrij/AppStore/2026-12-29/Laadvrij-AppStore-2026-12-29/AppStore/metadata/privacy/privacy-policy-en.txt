@@ -1,0 +1,19 @@
+Laadvrij privacy policy (iPhone, iPad and Apple Watch)
+Last updated: 29 December 2026
+
+Laadvrij has no accounts, no ads and no tracking.
+
+On your device
+Your regular chargers, recently viewed chargers, charge cards and settings are stored on your own device. Your chargers and charge cards are kept in sync through your own iCloud. We cannot access that.
+
+Your location
+If you allow it, the app uses your location to show nearby chargers and distances. We do not store your location. To load chargers, the app requests a section of the map from the Dutch National Road Traffic Data Portal (NDW). NDW sees your IP address and that map area. The map, routes and search are provided by Apple.
+
+Notifications
+If you turn on notifications, our server stores a notification token for your device, the chargers you follow and the days and times you choose, with the app version and device type. No name, email address or location is stored with it. When you turn notifications off in the app, we delete this. Devices that have not been in touch for 180 days are deleted automatically. The notification itself is delivered by Apple.
+
+Prices and busy times
+To show a price or expected busy times, the app requests them from our server. We do not store which charger you looked at.
+
+Your rights
+Would you like to know what we hold about your device, or have it deleted? Contact us at https://lrvdlinden.app/contact. You can also file a complaint with the Dutch Data Protection Authority.

@@ -1,0 +1,36 @@
+Loop niet meer voor niets naar je laadpaal. Laadvrij laat zien of jouw openbare laadpaal vrij is en stuurt een melding zodra er een plek vrijkomt.
+
+JE VASTE PAAL
+• Zie in één oogopslag of er een plek vrij is, en wanneer dat voor het laatst veranderde
+• Tik op “Waarschuw mij als hij vrijkomt” en onze server kijkt elke minuut voor je, hooguit 8 uur lang
+• Volg het wachten live op je toegangsscherm en in de Dynamic Island
+• Krijg een melding als je paal vol raakt, met een tip voor een vrije paal binnen 500 meter
+• Kies zelf op welke dagen en tijden je meldingen wilt
+
+ALLES OP DE KAART
+• Openbare laadpalen in Nederland op Apple Kaarten
+• Filter op vrije plekken, stekker en vermogen
+• Schakel over naar prijzen en zie de goedkoopste vrije paal in beeld
+• Bekijk de route in 3D en navigeer met Apple Kaarten of Google Maps
+• Vind eten, koffie en winkels op loopafstand van de paal
+
+PRIJS EN DRUKTE
+• Zie wat een paal per kWh rekent, als de aanbieder dat doorgeeft
+• Schat wat een laadbeurt kost
+• Voeg je eigen laadpassen toe met het tarief uit je contract en zie welke het voordeligst is
+• Bekijk per uur hoe druk een paal meestal is. Onze server meet dat zelf. Een nieuwe paal heeft daar eerst wat tijd voor nodig
+
+OOK ZONDER DE APP TE OPENEN
+• Widgets voor je beginscherm en toegangsscherm
+• Een eigen app voor je Apple Watch
+• Vraag het aan Siri: “Is mijn laadpaal vrij met Laadvrij”
+
+GOED OM TE WETEN
+• De status komt uit de open data van het Nationaal Dataportaal Wegverkeer (NDW). Hoe snel een wijziging binnenkomt, hangt af van de aanbieder van de paal
+• Laadvrij reserveert geen plek. Laden en betalen doe je met je eigen laadpas of app
+• Laadvrij is een onafhankelijke app en is niet verbonden aan NDW of een aanbieder van laadpalen
+
+PRIVACY
+Geen account, geen reclame en geen tracking. Je palen en laadpassen staan op je toestel en in je eigen iCloud. Zet je meldingen aan, dan bewaart onze server alleen een meldingscode, de palen die je volgt en je gekozen tijden. Zet je alles uit, dan wissen we dat.
+
+Meer apps van de ontwikkelaar: https://lrvdlinden.app

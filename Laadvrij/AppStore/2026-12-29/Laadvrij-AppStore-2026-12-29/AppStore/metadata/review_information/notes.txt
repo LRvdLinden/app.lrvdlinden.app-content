@@ -1,0 +1,36 @@
+WHAT THE APP DOES
+Laadvrij shows whether a public EV charge point in the Netherlands is free and notifies the driver when a spot opens up. It is made for people in the Netherlands who charge at a public charge point in their street. The app is in Dutch only.
+
+HOW TO TEST
+No login is required. Please note that all charge points are in the Netherlands.
+1. Open the app and tap "Verder" (Next) twice in the welcome screens. On the last screen tap "Nu niet" (Not now) or "Gebruik mijn locatie" (Use my location).
+2. The tab "Kaart" (Map) opens. If you are outside the Netherlands, your own location has no charge points. Type "Klompstraat 44 Apeldoorn" in the search field and tap a result. Pins with the number of free spots appear.
+3. Tap a pin. A sheet shows the status, power, free spots and price. Drag it up for busy times, cost estimate, connectors and places nearby.
+4. Tap the heart to make it your regular charge point. It now appears in the tab "Mijn paal" (My charger), in the widget and on Apple Watch.
+5. On the map, tap "Prijzen" (Prices) to show the price per kWh. The round buttons on the right are filters, free only, satellite, 3D and my location.
+6. To test notifications: open a charge point that shows "Bezet" (occupied; pin with 0) and tap "Waarschuw mij" (Alert me). Allow notifications. A Live Activity starts. The notification arrives when a spot really becomes free, which can take minutes to hours. "Stop" ends the wait.
+7. The tab "Meldingen" (Notifications) sets alerts, days and times for the regular charge point.
+8. The tab "Instellingen" (Settings) contains charge cards ("Laadpassen"), appearance, privacy policy and support.
+
+EXPECTED EMPTY STATES
+- Zoomed out, the map asks you to zoom in. Outside the Netherlands it shows no charge points.
+- Busy times ("Verwachte drukte") are measured by our own server from launch. Shortly after launch, or for a new charge point, the card says it is still being measured.
+- Some operators do not publish a price. The app then shows "Onbekend" (unknown).
+
+DATA SOURCE
+Status and prices come from the public open data of NDW (Nationaal Dataportaal Wegverkeer), the Dutch national road traffic data portal. The app is independent and not affiliated with NDW or a charge point operator. Map, search, routes and Look Around use MapKit.
+
+PERMISSIONS
+- Location, while using the app: asked in the welcome screens or when opening the map, to show nearby charge points and distances. Everything works without it; search for an address instead.
+- Notifications: asked only when the user turns on an alert. Without it the app works, but cannot alert.
+
+PUSH, LIVE ACTIVITIES AND TIME SENSITIVE
+Our server checks followed charge points every minute and sends a push when a spot becomes free. It also updates the Live Activity, which ends after at most 8 hours. The "spot is free" alert is Time Sensitive because the user asked for it and a free spot can be taken again within minutes. "Charger is full" alerts are normal notifications. We send no marketing. A user with alerts on may be told that a new app version is available.
+
+PURCHASES
+The app contains no in-app purchases, subscriptions or ads. It does not start charging sessions or take payments.
+
+OTHER
+- Navigation opens Apple Maps, or Google Maps if the user chooses it.
+- The system review prompt appears at the earliest 4 hours after first use and at most once a week.
+- Settings contains a card with a link to the developer's website, lrvdlinden.app.

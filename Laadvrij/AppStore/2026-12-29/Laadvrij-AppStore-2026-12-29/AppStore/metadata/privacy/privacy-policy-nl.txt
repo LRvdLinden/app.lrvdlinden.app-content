@@ -1,0 +1,19 @@
+Privacyverklaring Laadvrij (iPhone, iPad en Apple Watch)
+Laatst bijgewerkt: 29 december 2026
+
+Laadvrij heeft geen accounts, geen reclame en geen tracking.
+
+Op je toestel
+Je vaste palen, de palen die je laatst bekeek, je laadpassen en je instellingen staan op je eigen toestel. Je palen en laadpassen worden via je eigen iCloud gelijk gehouden. Daar kunnen wij niet bij.
+
+Je locatie
+Als je dat toestaat, gebruikt de app je locatie om palen in de buurt en de afstand te tonen. Wij slaan je locatie niet op. Om palen op te halen vraagt de app een stukje kaart op bij het Nationaal Dataportaal Wegverkeer (NDW). NDW ziet daarbij je IP-adres en dat kaartgebied. De kaart, de route en het zoeken komen van Apple.
+
+Meldingen
+Zet je meldingen aan, dan bewaart onze server een meldingscode van je toestel, de palen die je volgt en de dagen en tijden die je kiest, met de appversie en het soort toestel. Daar staat geen naam, e-mailadres of locatie bij. Zet je de meldingen in de app uit, dan wissen we dit. Toestellen die zich 180 dagen niet melden, wissen we vanzelf. De melding zelf loopt via Apple.
+
+Tarieven en drukte
+Om een prijs of de verwachte drukte te tonen vraagt de app die op bij onze server. Welke paal je bekeek bewaren we niet.
+
+Je rechten
+Wil je weten wat we van je toestel hebben, of wil je het laten wissen? Laat het weten via https://lrvdlinden.app/contact. Je kunt ook een klacht indienen bij de Autoriteit Persoonsgegevens.

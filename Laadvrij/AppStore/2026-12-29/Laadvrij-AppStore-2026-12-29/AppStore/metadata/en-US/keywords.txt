@@ -1,0 +1,1 @@
+ev,charging,station,electric,car,netherlands,dutch,charge,point,price,kwh,map,available,ccs,plug

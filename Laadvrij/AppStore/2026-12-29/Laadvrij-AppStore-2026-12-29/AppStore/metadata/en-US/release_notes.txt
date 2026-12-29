@@ -1,0 +1,1 @@
+The first version of Laadvrij. See if your regular charge point is free, get a notification when a spot opens up, and find other chargers with their prices on the map.

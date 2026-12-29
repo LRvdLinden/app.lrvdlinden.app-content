@@ -1,0 +1,38 @@
+Stop walking to your charger for nothing. Laadvrij shows whether your public charge point is free and sends a notification as soon as a spot opens up.
+
+The app is available in Dutch and covers public charge points in the Netherlands only.
+
+YOUR REGULAR CHARGER
+• See at a glance if a spot is free, and when that last changed
+• Ask to be alerted and our server checks every minute for you, for up to 8 hours
+• Follow the wait live on your Lock Screen and in the Dynamic Island
+• Get a notification when your charger fills up, with a tip for a free one within 500 metres
+• Choose the days and times for your notifications
+
+EVERYTHING ON THE MAP
+• Public charge points in the Netherlands on Apple Maps
+• Filter by free spots, connector and power
+• Switch to prices and see the cheapest free charger in view
+• View the route in 3D and navigate with Apple Maps or Google Maps
+• Find food, coffee and shops within walking distance
+
+PRICES AND BUSY TIMES
+• See the price per kWh, when the operator publishes it
+• Estimate the cost of a charging session
+• Add your own charge cards with the rates from your contract and see which is cheapest
+• See how busy a charger usually is per hour. Our server measures this itself, so a new charger needs some time first
+
+WITHOUT OPENING THE APP
+• Widgets for your Home Screen and Lock Screen
+• An app for Apple Watch
+• Siri and Shortcuts, in Dutch
+
+GOOD TO KNOW
+• Status comes from the open data of the Dutch National Road Traffic Data Portal (NDW). How quickly a change arrives depends on the operator
+• Laadvrij does not reserve a spot. You charge and pay with your own card or app
+• Laadvrij is an independent app and is not affiliated with NDW or any charge point operator
+
+PRIVACY
+No account, no ads, no tracking. Your chargers and charge cards stay on your device and in your own iCloud. If you turn on notifications, our server only stores a notification token, the chargers you follow and the times you chose. Turn everything off and we delete that.
+
+More apps from the developer: https://lrvdlinden.app
