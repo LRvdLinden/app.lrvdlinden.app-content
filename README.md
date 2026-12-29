@@ -227,3 +227,6 @@ De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.Overstapr` (map
 
 De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.standr` (`social/`); de website wordt als ZIP met een `/web`-map opgeleverd.
 
+## Laadvrij
+- `Laadvrij/OG/`: OG-afbeeldingen van laadvrij.lrvdlinden.app per datum (zip én uitgepakte map).
+  2026-12-29: homepage, Android, support en privacy, alleen Nederlands, 1200×630. Bron: `tools/og.py` in LRvdLinden/app.lrvdlinden.laadvrij, gepubliceerd in `website/og/`.
