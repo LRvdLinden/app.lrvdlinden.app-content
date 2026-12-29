@@ -1,7 +1,7 @@
 import sys, subprocess, pathlib
 from playwright.sync_api import sync_playwright
 D=pathlib.Path(__file__).parent.resolve()
-FPS=30; DUR=18
+FPS=30; DUR=30
 import os, glob
 CHROME=os.environ.get("CHROME") or (glob.glob("/opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell") or [None])[-1]
 def main(out, only=None):

@@ -1,6 +1,6 @@
 # Zelfgemaakte beat (geen samples, geen auteursrechtelijke muziek): kick, hat, bas, pad, whooshes op de sneden.
 import numpy as np, wave, sys
-SR=44100; DUR=18; N=SR*DUR; BPM=120; B=60/BPM
+SR=44100; DUR=30; N=SR*DUR; BPM=120; B=60/BPM
 rng=np.random.default_rng(7)
 y=np.zeros(N)
 def add(t0,sig,g=1.0):
