@@ -1,0 +1,1 @@
+The first version of Laadvrij. See if your regular charge point is free, get a notification when a spot opens up, and find other chargers with their prices on the map. Navigate in the app with voice, lane guidance and live traffic, and with charging stops that suit your car. Group the chargers in your street, scan the QR code on a charger and report a fault.

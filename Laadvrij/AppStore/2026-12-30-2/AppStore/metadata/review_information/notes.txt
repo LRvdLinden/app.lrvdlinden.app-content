@@ -1,0 +1,42 @@
+WHAT THE APP DOES
+Laadvrij shows whether a public EV charge point in the Netherlands is free and notifies the driver when a spot opens up. It also has its own turn-by-turn navigation with charging stops. The app is in Dutch only.
+
+HOW TO TEST
+No login is required. Please note that all charge points are in the Netherlands.
+1. Open the app and tap "Verder" (Next) twice in the welcome screens. On the last screen tap "Nu niet" (Not now) or "Gebruik mijn locatie" (Use my location).
+2. The tab "Kaart" (Map) opens. If you are outside the Netherlands, your own location has no charge points. Type "Klompstraat 44 Apeldoorn" in the search field and tap a result. Pins with the number of free spots appear.
+3. Tap a pin. A sheet shows the status, power, free spots and price. Drag it up for busy times, cost estimate, connectors and places nearby.
+4. Tap the heart to make it your regular charge point. It now appears in the tab "Mijn paal" (My charger), in the widget and on Apple Watch.
+5. On the map, tap "Prijzen" (Prices) to show the price per kWh.
+6. To test notifications: open a charge point that shows "Bezet" (occupied; pin with 0) and tap "Waarschuw mij" (Alert me). Allow notifications. A Live Activity starts. The notification arrives when a spot really becomes free, which can take minutes to hours. "Stop" ends the wait.
+7. The tab "Meldingen" (Notifications) sets alerts, days and times for the regular charge point.
+8. The tab "Reis" (Trip): tap "Van" (From) and pick "Apeldoorn", tap "Naar" (To) and pick "Maastricht", choose a car, set the battery to 50% and tap "Bereken de route". Up to three routes with stops appear.
+   Navigation: open a charge point and tap "Navigeer", or use the navigate button on the map and type an address. Allow location, choose a route and tap "Start navigatie". It starts at your own location and works worldwide.
+9. The QR icon in the map's search field opens the scanner. Without a charger, type "LC7265" and tap "Zoek".
+10. At the bottom of a charger's sheet, "Meld een storing" (Report a fault) offers six fixed choices.
+11. The tab "Instellingen" (Settings) contains your car, charge cards, appearance, privacy policy and support.
+
+EXPECTED EMPTY STATES
+- Busy times ("Verwachte drukte") are measured by our own server and are empty at first.
+- Without a published price the app shows "Onbekend" (unknown).
+- Live traffic covers the Netherlands and Germany. Elsewhere the app says it has none.
+
+DATA SOURCE
+Status and prices: public open data of NDW, the Dutch national road traffic data portal. Car data: Open EV Data (MIT). The app is independent and not affiliated with NDW or an operator. Map and search use MapKit. Navigation: OpenStreetMap data, routes by FOSSGIS, traffic by NDW and Autobahn GmbH.
+
+PERMISSIONS
+- Location, while using the app: nearby charge points, distances and navigation. Only navigation requires it.
+- Background location and audio: only during a navigation the user started, for guidance with the screen off. Both stop with "Stop" or on arrival. Start and destination go to our server for routing and are not stored.
+- Camera: only when the scanner opens. Images stay on the device. Typing the number works too.
+- Notifications: asked only when the user turns on an alert.
+
+PUSH, LIVE ACTIVITIES AND TIME SENSITIVE
+Our server checks followed charge points every minute, sends a push when a spot becomes free and updates the Live Activity, which ends after at most 8 hours. The "spot is free" alert is Time Sensitive: the user asked for it and a spot can be taken within minutes. We send no marketing.
+
+PURCHASES
+The app contains no in-app purchases, subscriptions or ads.
+
+OTHER
+- CarPlay uses the EV charging entitlement. It lists nearby and saved charge points; choosing one opens Apple Maps, not our own navigation.
+- The system review prompt appears at the earliest 4 hours after first use and at most once a week.
+- Settings contains a card with a link to the developer's website, lrvdlinden.app.
