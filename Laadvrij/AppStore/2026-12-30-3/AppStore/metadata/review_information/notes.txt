@@ -1,0 +1,43 @@
+WHAT THE APP DOES
+Laadvrij shows whether a public EV charge point in the Netherlands is free and notifies the driver when a spot opens up. It also has its own turn-by-turn navigation. The app is in Dutch only.
+
+HOW TO TEST
+No login is required. All charge points are in the Netherlands.
+1. Open the app and tap "Verder" (Next) twice in the welcome screens. On the last screen tap "Nu niet" (Not now) or "Gebruik mijn locatie" (Use my location).
+2. The tab "Kaart" (Map) opens. If you are outside the Netherlands, your own location has no charge points. Type "Klompstraat 44 Apeldoorn" in the search field and tap a result. Pins with the number of free spots appear.
+3. Tap a pin. A sheet shows the status, power, free spots and price.
+4. Tap the heart to make it your regular charge point.
+5. Notifications: open a charge point that shows "Bezet" (occupied; pin with 0) and tap "Waarschuw mij" (Alert me). Allow notifications. A Live Activity starts. The notification arrives when a spot really becomes free, which can take minutes to hours. "Stop" ends the wait.
+6. The tab "Reis" (Trip): tap "Van" (From) and pick "Apeldoorn", tap "Naar" (To) and pick "Maastricht", choose a car, set the battery to 50% and tap "Bereken de route". Up to three routes with stops appear.
+7. Navigation: open a charge point and tap "Navigeren" or "Ga, … min", or use the top right button on the map and type an address. Allow location, choose a route and tap "Start navigatie". It works worldwide.
+8. The QR icon in the map's search field opens the scanner. Without a charger, type "LC7265" and tap "Zoek".
+9. "Instellingen" (Settings) > "Navigatie": route, voice and warning options, "Thuis" (Home) and "Werk" (Work).
+
+EXPECTED EMPTY STATES
+- Busy times ("Verwachte drukte") are measured by our own server and are empty at first.
+- Live traffic covers the Netherlands and Germany. Speed cameras and road reports work in the Netherlands only.
+
+SPEED CAMERAS (GUIDELINE 1.4.4)
+Speed camera warnings are off by default and only work inside the Netherlands, where they are legal. Our server returns none elsewhere. When turning them on, the app explains the rules in Germany, France and Switzerland. Fixed cameras show the speed limit when known, to help drivers keep to it. The app has no DUI or alcohol checkpoints: no category, no data and no way to report one.
+
+ROAD REPORTS
+Drivers can report seven fixed types: speed check, traffic jam, accident, stopped car, obstacle, poor visibility, slippery road. No free text, photos, names or contact between users. Others confirm or reject a report. Unconfirmed reports expire in 30 to 90 minutes. All are deleted after 24 hours. Rate limits apply.
+
+DATA SOURCE
+Status, prices, traffic and bridges: open data of NDW. Speed cameras and routes: OpenStreetMap, FOSSGIS. Parking: RDW. German traffic: Autobahn GmbH. Cars: Open EV Data (MIT). Map and search: MapKit. The app is independent.
+
+PERMISSIONS
+- Location, while using the app: nearby chargers and navigation.
+- Background location and audio: only during a trip or "Meerijden" (ride along, alerts without a route) that the user started, for guidance with the screen off. Both stop with "Stop", a trip also on arrival. Positions sent for routes and traffic are not stored. Only the place of a road report is.
+- Camera: only when the scanner opens. Images stay on the device.
+- Notifications: asked only when the user turns on an alert.
+
+PUSH, LIVE ACTIVITIES AND TIME SENSITIVE
+Our server checks followed charge points every minute and sends a push when a spot becomes free. That Live Activity ends after at most 8 hours. The alert is Time Sensitive: the user asked for it and a spot can be taken within minutes. A second Live Activity shows the next turn during a trip and ends with the trip. No marketing.
+
+PURCHASES
+None. No ads.
+
+OTHER
+- CarPlay uses the EV charging entitlement: it lists charge points and opens the route in Apple Maps.
+- Settings has a link to the developer's website.

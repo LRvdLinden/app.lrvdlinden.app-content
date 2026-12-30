@@ -1,0 +1,64 @@
+Stop walking to your charger for nothing. Laadvrij shows whether your public charge point is free and sends a notification as soon as a spot opens up. Then it navigates you there in the app, with charging stops along the way if you need them.
+
+The app is available in Dutch and shows live charge point status in the Netherlands only. Voice guidance is in Dutch.
+
+YOUR REGULAR CHARGER
+• See at a glance if a spot is free, and when that last changed
+• Ask to be alerted and our server checks every minute for up to 8 hours
+• Follow the wait live on your Lock Screen and Dynamic Island
+• Get a notification when your charger fills up, with a tip for a free one within 500 metres
+• Choose the days and times for your notifications
+
+EVERYTHING ON THE MAP
+• Public charge points in the Netherlands on Apple Maps
+• Filter by free spots, connector, power and operator
+• Scan the QR code on a charger, or type its number
+• Switch to prices and see the cheapest free charger
+• Report a fault and see what others reported about a charger
+
+NAVIGATION IN THE APP
+• Drive to a charger or another address, also outside the Netherlands, with voice and lane guidance
+• Pick from up to three routes and avoid motorways, tolls or ferries
+• Add stops and drag them into the right order
+• See traffic jams, accidents, roadworks and open bridges. Outside the Netherlands, live traffic covers Germany only
+• Laadvrij looks for a faster route when there is a jam
+• Set Home and Work and leave with one tap
+• Report a jam or accident and see what others report
+• Turn on speed cameras and average speed checks. Netherlands only, off by default
+• Use Meerijden (ride along) when you know the way but still want alerts
+• Navigate by bike or on foot too
+• Find your parked car again
+• If your charger fills up on the way, we suggest a free one nearby
+
+ON A TRIP
+• Pick your car from more than 700 models, or enter it yourself
+• Compare up to three routes by travel time, charging time and stops
+• See your battery level on arrival at each stop and how long you charge. In the Netherlands you also see if a spot is free now
+• Start the route with all stops in the app
+
+PRICES AND BUSY TIMES
+• See the price per kWh, when the operator publishes it
+• Add your charge cards with your own rates
+• See how busy a charger usually is per hour. We measure this ourselves, so a new charger needs some time first
+
+WITHOUT OPENING THE APP
+• Widgets, and an app for Apple Watch
+• Your trip on the Lock Screen and in the Dynamic Island
+• Buttons for Control Center, from iOS 18
+• Siri and Shortcuts, in Dutch
+• Nearby chargers on CarPlay. The route opens there in Apple Maps
+
+GOOD TO KNOW
+• Status comes from the open data of NDW, the Dutch road traffic data portal. How quickly a change arrives depends on the operator
+• The range is an estimate and depends on your speed and the weather
+• Fast chargers along the route are included for the Netherlands and twenty other European countries. We only know if they are free in the Netherlands
+• In Switzerland, merely having an app that warns about speed cameras on your phone can be a problem. Delete Laadvrij before you drive there
+• Road signs always come first. Navigating with the screen off uses your location and extra battery
+• A fault report is not sent to the operator
+• Laadvrij does not reserve a spot. You charge and pay with your own card or app
+• Laadvrij is not affiliated with NDW or any charge point operator
+
+PRIVACY
+No account, no ads, no tracking. Your chargers and charge cards stay on your device and in your own iCloud. For notifications, our server stores a token, your chargers and your times until you turn them off. While you navigate or use Meerijden, your position goes to our server to fetch the route and traffic. We do not store it. If you report something on the road, we keep the type, place, direction and time for at most 24 hours. We keep a charger fault for 30 days. Neither can be traced back to you.
+
+More apps from the developer: https://lrvdlinden.app

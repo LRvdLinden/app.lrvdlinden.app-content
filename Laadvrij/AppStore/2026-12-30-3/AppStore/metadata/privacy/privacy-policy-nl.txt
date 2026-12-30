@@ -1,0 +1,40 @@
+Privacyverklaring Laadvrij (iPhone, iPad en Apple Watch)
+Laatst bijgewerkt: 30 december 2026
+
+Laadvrij heeft geen accounts, geen reclame en geen tracking.
+
+Op je toestel
+Je vaste palen, de palen die je laatst bekeek, je laadpassen, je auto en je instellingen staan op je eigen toestel. Dat geldt ook voor Thuis en Werk, je bestemmingen, je opgeslagen routes, je ritten en de plek waar je geparkeerd staat. Je palen en laadpassen worden via je eigen iCloud gelijk gehouden. Daar kunnen wij niet bij.
+
+Je locatie
+Als je dat toestaat, gebruikt de app je locatie om palen in de buurt en de afstand te tonen. We slaan je locatie niet op. Er is één uitzondering: meld je onderweg iets, dan bewaren we de plek van die melding hooguit 24 uur. Om palen op te halen vraagt de app een stukje kaart op bij het Nationaal Dataportaal Wegverkeer (NDW). NDW ziet daarbij je IP-adres en dat kaartgebied. De kaart en het zoeken komen van Apple. Vul je bij Thuis of Werk een adres in, dan zoekt Apple de plek erbij.
+
+Meldingen
+Zet je meldingen aan, dan bewaart onze server een meldingscode van je toestel, de palen die je volgt en de dagen en tijden die je kiest, met de appversie en het soort toestel. Daar staat geen naam, e-mailadres of locatie bij. Zet je de meldingen in de app uit, dan wissen we dit. Toestellen die zich 180 dagen niet melden, wissen we vanzelf. De melding zelf loopt via Apple.
+
+Tarieven en drukte
+Om een prijs of de verwachte drukte te tonen vraagt de app die op bij onze server. Welke paal je bekeek bewaren we niet.
+
+Camera
+De camera gebruiken we alleen om een QR-code of paalnummer te scannen, en pas als jij dat opent. Het beeld blijft op je toestel. Alleen de tekst uit de code gaat naar onze server, om de paal erbij te zoeken. Die tekst bewaren we niet.
+
+Routeplanner
+Je auto, je accustand en je laadstops worden op je toestel berekend en blijven daar. De app vraagt de route op bij Apple Kaarten. Om snelladers te vinden stuurt de app een vereenvoudigde lijn van de route naar onze server. Die bewaren we niet.
+
+Navigeren
+Start je een route, dan gaan je beginpunt, tussenstops en bestemming naar onze server. Die vraagt de route op bij FOSSGIS, een vereniging in Duitsland. FOSSGIS ziet daarbij onze server, niet jouw toestel. Onderweg vraagt de app elke paar minuten het verkeer langs je route op. We slaan je route en je locatie niet op. De verwachte reistijd kan de app bij Apple opvragen. De app gebruikt je locatie met het scherm uit alleen zolang de navigatie of Meerijden loopt.
+
+Meerijden zonder route
+De app stuurt ongeveer elke minuut of elke 4 kilometer je plek en rijrichting naar onze server. Die stuurt het verkeer in de buurt terug. We bewaren je plek niet.
+
+Melden wat je ziet
+Van een melding op de weg bewaren we het soort, de plek, de rijrichting en de tijd, met een code die niet naar jou te herleiden is. Hetzelfde geldt als je een melding van een ander bevestigt. Anderen zien het soort, de plek, de tijd en het aantal melders. Na 24 uur wissen we de melding. Tegen misbruik gebruiken we een versleutelde vorm van je IP-adres die elke dag verandert.
+
+Zoeken langs de route en parkeren
+Zoek je koffie of een supermarkt langs je route, dan loopt dat via Apple. Zoek je een parkeergarage, dan sturen we de plek waar je zoekt naar onze server. We bewaren niet wie wat zocht. Waar je auto staat onthoudt alleen je toestel.
+
+Storing melden
+Van een melding bewaren we om welke paal het gaat, wat er mis is en hoe laat je het meldde. Daar hoort een code bij die voorkomt dat iemand dubbel telt. Die code verschilt per paal en is niet naar jou te herleiden. Anderen zien alleen het soort storing, het aantal meldingen en de tijd. Na 30 dagen wissen we de melding. Tegen misbruik bewaren we een versleutelde vorm van je IP-adres, hooguit twee dagen.
+
+Je rechten
+Wil je weten wat we van je toestel hebben, of wil je het laten wissen? Laat het weten via https://lrvdlinden.app/contact. Je kunt ook een klacht indienen bij de Autoriteit Persoonsgegevens.

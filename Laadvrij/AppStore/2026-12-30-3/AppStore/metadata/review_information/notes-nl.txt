@@ -1,0 +1,40 @@
+(Nederlandse kopie ter informatie, niet uploaden)
+
+WAT DE APP DOET
+Laadvrij laat zien of een openbare laadpaal in Nederland vrij is en stuurt een melding als er een plek vrijkomt. De app navigeert ook zelf, van afslag tot afslag. De app is alleen in het Nederlands.
+
+TESTEN
+Inloggen is niet nodig. Alle laadpalen staan in Nederland.
+1. Open de app en tik twee keer op "Verder". Kies op het laatste scherm "Nu niet" of "Gebruik mijn locatie".
+2. Het tabblad Kaart opent. Buiten Nederland staan er bij je eigen locatie geen palen. Typ "Klompstraat 44 Apeldoorn" en tik op een resultaat. Er verschijnen pinnen met het aantal vrije plekken.
+3. Tik op een pin. Je ziet de status, het vermogen, de vrije plekken en de prijs.
+4. Tik op het hartje om er je vaste paal van te maken.
+5. Meldingen: open een paal die bezet is, tik op "Waarschuw mij" en sta meldingen toe. Er start een Live Activity. De melding komt als er echt een plek vrijkomt; dat kan minuten tot uren duren. "Stop" beëindigt het wachten.
+6. Tabblad Reis: kies bij Van "Apeldoorn" en bij Naar "Maastricht", kies een auto, zet de accu op 50% en tik op "Bereken de route". Er verschijnen tot drie routes met laadstops.
+7. Navigatie: open een paal en tik op "Navigeren" of "Ga, … min", of gebruik de knop rechtsboven op de kaart en typ een adres. Sta je locatie toe, kies een route en tik op "Start navigatie". Dit werkt wereldwijd.
+8. Het QR-icoon in het zoekveld van de kaart opent de scanner. Zonder paal: typ "LC7265" en tik op "Zoek".
+9. Instellingen > Navigatie: route, stem, waarschuwingen, Thuis en Werk.
+
+LEGE SCHERMEN DIE KLOPPEN
+De verwachte drukte meten we zelf, dus die is eerst leeg. Live verkeer is er voor Nederland en Duitsland. Flitspalen en meldingen op de weg werken alleen in Nederland.
+
+FLITSPALEN (RICHTLIJN 1.4.4)
+Standaard uit en alleen in Nederland, waar het mag. Buiten Nederland stuurt onze server er geen. Bij het aanzetten legt de app de regels in Duitsland, Frankrijk en Zwitserland uit. Bij vaste camera's staat de maximumsnelheid als die bekend is. Alcoholcontroles kun je niet zien en niet melden.
+
+MELDINGEN OP DE WEG
+Zeven vaste soorten: flitser, file, ongeval, stilstaande auto, iets op de weg, slecht zicht en glad. Geen vrije tekst, foto's, namen of contact tussen gebruikers. Anderen bevestigen of wijzen af. Zonder bevestiging verloopt een melding na 30 tot 90 minuten. Alles is na 24 uur gewist.
+
+BRONNEN
+Status, prijzen, verkeer en bruggen: open data van NDW. Flitspalen en routes: OpenStreetMap en FOSSGIS. Parkeren: RDW. Duits verkeer: Autobahn GmbH. Auto's: Open EV Data (MIT). Kaart en zoeken: MapKit. De app is onafhankelijk.
+
+TOESTEMMINGEN
+Locatie tijdens gebruik: palen in de buurt en navigatie. Locatie en geluid op de achtergrond alleen tijdens een rit of Meerijden die de gebruiker zelf startte. Plekken voor route en verkeer bewaren we niet, alleen de plek van een melding op de weg. Camera pas als de scanner opengaat. Meldingen pas als iemand er een aanzet.
+
+PUSH, LIVE ACTIVITIES EN TIJDGEVOELIG
+De server kijkt elke minuut en stuurt een melding als er plek is. Die Live Activity stopt na hooguit 8 uur. De melding is tijdgevoelig, omdat de gebruiker erom vroeg en een plek zo weer bezet kan zijn. Een tweede Live Activity toont de volgende afslag en stopt met de rit. Geen reclame.
+
+AANKOPEN
+Geen aankopen en geen reclame.
+
+OVERIG
+CarPlay gebruikt het recht voor laden: het toont laadpalen en opent de route in Apple Kaarten. In Instellingen staat een link naar de site van de ontwikkelaar.

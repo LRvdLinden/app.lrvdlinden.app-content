@@ -1,0 +1,9 @@
+The first version of Laadvrij. See if your regular charge point is free, get a notification when a spot opens up, and find other chargers with their prices on the map.
+
+You navigate in the app itself:
+• up to three routes, stops, and charging stops that suit your car
+• live traffic, and reports from other drivers
+• speed cameras and average speed checks in the Netherlands, if you turn them on
+• Meerijden (ride along) without a route, plus cycling and walking
+• Home and Work as fixed places, also with Siri and from Control Center
+• your trip on the Lock Screen and in the Dynamic Island

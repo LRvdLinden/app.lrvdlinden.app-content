@@ -1,0 +1,62 @@
+Loop niet meer voor niets naar je laadpaal. Laadvrij laat zien of jouw openbare laadpaal vrij is en stuurt een melding zodra er een plek vrijkomt. Daarna navigeer je er in de app naartoe, met laadstops onderweg als dat nodig is.
+
+JE VASTE PAAL
+• Zie in één oogopslag of er een plek vrij is, en wanneer dat voor het laatst veranderde
+• Tik op “Waarschuw mij als hij vrijkomt” en onze server kijkt elke minuut voor je, hooguit 8 uur lang
+• Volg het wachten live op je toegangsscherm en in de Dynamic Island
+• Krijg een melding als je paal vol raakt, met een tip voor een vrije paal binnen 500 meter
+• Kies zelf op welke dagen en tijden je meldingen wilt
+
+ALLES OP DE KAART
+• Openbare laadpalen in Nederland op Apple Kaarten
+• Filter op vrije plekken, stekker, vermogen en aanbieder
+• Scan de QR-code op een paal, of typ het nummer
+• Schakel over naar prijzen en zie de goedkoopste vrije paal in beeld
+• Meld een storing en zie wat anderen over een paal melden
+
+NAVIGEREN IN DE APP
+• Rijd naar een laadpaal of een ander adres, ook buiten Nederland, met stem en rijstroken
+• Kies uit hooguit drie routes en vermijd snelwegen, tol of veerponten
+• Zet tussenstops erbij en sleep ze in de goede volgorde
+• Zie files, ongevallen, wegwerk en open bruggen. Buiten Nederland is er alleen in Duitsland live verkeer
+• Bij een file zoekt Laadvrij zelf een snellere route
+• Vul Thuis en Werk in en vertrek met één tik
+• Meld een file of ongeval en zie wat anderen melden
+• Zet flitspalen en trajectcontroles aan. Alleen in Nederland, standaard uit
+• Gebruik Meerijden als je de weg kent en toch waarschuwingen wilt
+• Navigeer ook op de fiets of te voet
+• Vind je geparkeerde auto terug
+• Raakt je laadpaal onderweg vol, dan krijg je een vrije paal in de buurt voorgesteld
+
+OP REIS
+• Kies je auto uit ruim 700 modellen, of vul hem zelf in
+• Vergelijk tot drie routes met reistijd, laadtijd en laadstops
+• Zie per stop met hoeveel procent je aankomt en hoe lang je laadt. In Nederland zie je ook of er nu plek is
+• Start de route met alle stops in de app
+
+PRIJS EN DRUKTE
+• Zie wat een paal per kWh rekent, als de aanbieder dat doorgeeft
+• Voeg je laadpassen toe met je eigen tarief en zie welke het voordeligst is
+• Bekijk per uur hoe druk een paal meestal is. We meten dat zelf, dus een nieuwe paal heeft eerst wat tijd nodig
+
+OOK ZONDER DE APP TE OPENEN
+• Widgets, en een eigen app voor je Apple Watch
+• Je rit op je toegangsscherm en in de Dynamic Island
+• Knoppen voor het Bedieningspaneel, vanaf iOS 18
+• Siri: “Is mijn laadpaal vrij met Laadvrij” of “Navigeer naar huis met Laadvrij”
+• Laadpalen in de buurt op CarPlay. De route opent daar in Apple Kaarten
+
+GOED OM TE WETEN
+• De status komt uit de open data van NDW. Hoe snel een wijziging binnenkomt, hangt af van de aanbieder
+• De actieradius is een schatting en hangt af van je snelheid en het weer
+• Snelladers langs de route staan erin voor Nederland en twintig andere Europese landen. Of ze vrij zijn, weten we alleen in Nederland
+• In Zwitserland kan een app die voor flitsers waarschuwt al op je telefoon een probleem zijn. Verwijder Laadvrij voordat je erheen rijdt
+• Verkeersborden gaan altijd voor. Navigeren met het scherm uit gebruikt je locatie en kost extra batterij
+• Een storingsmelding gaat niet naar de aanbieder van de paal
+• Laadvrij reserveert geen plek. Laden en betalen doe je met je eigen laadpas of app
+• Laadvrij is niet verbonden aan NDW of een aanbieder van laadpalen
+
+PRIVACY
+Geen account, geen reclame en geen tracking. Je palen en laadpassen staan op je toestel en in je eigen iCloud. Voor meldingen bewaart onze server een meldingscode, je palen en je tijden, tot je ze uitzet. Bij navigeren en Meerijden gaat je plek naar onze server voor de route en het verkeer. Die bewaren we niet. Meld je iets op de weg, dan bewaren we het soort, de plek, de richting en de tijd hooguit 24 uur. Een storing bij een paal bewaren we 30 dagen. Beide zijn niet naar jou te herleiden.
+
+Meer apps van de ontwikkelaar: https://lrvdlinden.app

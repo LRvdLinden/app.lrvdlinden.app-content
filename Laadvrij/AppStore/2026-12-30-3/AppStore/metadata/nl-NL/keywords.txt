@@ -1,0 +1,1 @@
+laadpalen,opladen,elektrisch,auto,ev,laadpas,laadpunt,snellader,prijs,flitser,file,route,kaart
