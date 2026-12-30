@@ -237,6 +237,8 @@ De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.standr` (`socia
   2026-12-29: homepage, Android, support en privacy, alleen Nederlands, 1200×630. Bron: `tools/og.py` in LRvdLinden/app.lrvdlinden.laadvrij, gepubliceerd in `website/og/`.
 - `Laadvrij/Forum/`: beelden en teksten voor het Homey Community-topic per datum (zip én uitgepakte map).
   2026-12-30: start-topic (Engels) met de navigatie-gif, iPhone-beelden en Homey-widgets. In `teksten/` het start-topic van v1.0.0 en de changelogs van v0.0.1, v0.0.2, v1.0.1 en v1.0.2; in `eerder/` de vier eerste forumbeelden van de Homey-app. Bron van de beelden: `website/assets/forum/` in LRvdLinden/app.lrvdlinden.laadvrij.
+- `Laadvrij/Socials/`: uitlegfilms en postteksten voor Facebook per datum (zip én uitgepakte map).
+  2026-12-30: uitleg van 45 seconden in het Nederlands, 4:5, als MP4 (1080×1350, 30 fps, zonder geluid) en GIF (540×675, 15 fps). `laadvrij-uitleg-nu` heeft "Binnenkort" bij de App Store-knop, `laadvrij-uitleg-appstore` niet en is voor na de goedkeuring. `laadvrij-facebook.md` heeft een tekst per versie en de alt-tekst. Bron in `bron/`: `uitleg.html` is de tijdlijn (los te openen in de browser), `render.py` en `gif.sh` maken de films. Beelden: echte opnames van build 7, de navigatie van de homepage en de Homey-widgets uit LRvdLinden/app.lrvdlinden.laadvrij.
 - `Laadvrij/CarPlay/`: aanvraag bij Apple voor CarPlay-navigatie per datum (zip én uitgepakte map).
   2026-12-30: antwoorden voor het aanvraagformulier (Engels) en drie screenshots: rijstroken en afritten, live verkeer en omleiden, routekeuze en laadstops. Bron: LRvdLinden/app.lrvdlinden.laadvrij, uitleg in `ios/CARPLAY.md`.
 
