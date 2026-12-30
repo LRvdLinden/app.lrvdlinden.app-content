@@ -1,0 +1,32 @@
+APP TYPE
+Navigation (turn-by-turn directions)
+
+
+TELL US ABOUT YOUR APP.
+Laadvrij (app.lrvdlinden.laadvrij, team EU3UY476T6) is a free turn-by-turn navigation app for drivers of electric cars. It gives spoken directions to any address and to public charge points, with lane guidance, exits, speed limits, live traffic and automatic rerouting. The driver enters the battery level and car model, and the app adds charging stops when the range is too short. If the chosen charge point in the Netherlands fills up on the way, the app offers a free one nearby.
+
+The app calculates its own routes on OpenStreetMap data and draws them on Apple Maps with MapKit. Routes work worldwide. Live traffic covers the Netherlands and Germany. The app is in Dutch, has no ads and needs no account. Website: https://laadvrij.lrvdlinden.app
+
+The app already has the EV charging entitlement (com.apple.developer.carplay-charging). Because CarPlay entitlements may not be combined, we would like to replace it with the navigation entitlement (com.apple.developer.carplay-maps). We keep using the EV charging entitlement until then.
+
+
+WHAT SPECIFIC CARPLAY FEATURES DO YOU PLAN TO IMPLEMENT?
+- Map template with our own route, live traffic and the position of the car
+- Trip previews with alternative routes, travel time and distance
+- Navigation session with upcoming maneuvers, lane guidance, exits and travel estimates
+- Spoken directions, with a mute button
+- Navigation alerts for a faster route around traffic, or when the chosen charge point has filled up
+- Automatic rerouting when the driver leaves the route
+- A list with saved and nearby available charge points to start navigation
+
+Everything can be completed on the CarPlay screen. The code is written and uses CPMapTemplate, CPNavigationSession, CPTrip, CPManeuver, CPNavigationAlert and CPListTemplate.
+
+
+APP STORE URL (OPTIONAL)
+Leeg laten: de app staat nog niet in de App Store.
+
+
+SCREENSHOTS
+1-lane-guidance-and-exits.jpg
+2-live-traffic-and-rerouting.jpg
+3-route-choice-and-charging-stops.jpg

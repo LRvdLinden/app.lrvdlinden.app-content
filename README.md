@@ -234,6 +234,10 @@ De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.standr` (`socia
   2026-12-30-2: versie 1.0.0 (build 6). Teksten NL en EN en review-notities bijgewerkt voor navigatie in de app, live verkeer, laadstops en CarPlay. Beelden ongewijzigd.
 - `Laadvrij/OG/`: OG-afbeeldingen van laadvrij.lrvdlinden.app per datum (zip én uitgepakte map).
   2026-12-29: homepage, Android, support en privacy, alleen Nederlands, 1200×630. Bron: `tools/og.py` in LRvdLinden/app.lrvdlinden.laadvrij, gepubliceerd in `website/og/`.
+- `Laadvrij/Forum/`: beelden en teksten voor het Homey Community-topic per datum (zip én uitgepakte map).
+  2026-12-30: start-topic (Engels) met de navigatie-gif, iPhone-beelden en Homey-widgets. In `teksten/` het start-topic van v1.0.0 en de changelogs van v0.0.1, v0.0.2, v1.0.1 en v1.0.2; in `eerder/` de vier eerste forumbeelden van de Homey-app. Bron van de beelden: `website/assets/forum/` in LRvdLinden/app.lrvdlinden.laadvrij.
+- `Laadvrij/CarPlay/`: aanvraag bij Apple voor CarPlay-navigatie per datum (zip én uitgepakte map).
+  2026-12-30: antwoorden voor het aanvraagformulier (Engels) en drie screenshots: rijstroken en afritten, live verkeer en omleiden, routekeuze en laadstops. Bron: LRvdLinden/app.lrvdlinden.laadvrij, uitleg in `ios/CARPLAY.md`.
 
 ## Martijn Poppen
 - `Martijn Poppen/OG/`: OG-afbeeldingen van homey.martijnpoppen.nl (Homey-apps van Martijn Poppen) per datum. `MartijnPoppen-OG-2026-12-30.zip`: homepage en 22 app-pagina's, elk in NL en EN, 1200 × 630 JPG, met README (pagina, taal, alt-tekst). Bron: `scripts/make_og.py` in `LRvdLinden/web-martijn-poppen`.
