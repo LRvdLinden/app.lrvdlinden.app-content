@@ -1,0 +1,40 @@
+Laadvrij privacy policy (iPhone, iPad and Apple Watch)
+Last updated: 30 December 2026
+
+Laadvrij has no accounts, no ads and no tracking.
+
+On your device
+Your regular chargers, recently viewed chargers, charge cards, car and settings are stored on your own device. The same goes for Home and Work, your destinations, saved routes, trips and the place where you parked. Your chargers and charge cards are kept in sync through your own iCloud. We cannot access that.
+
+Your location
+If you allow it, the app uses your location to show nearby chargers and distances. We do not store your location. There is one exception: if you report something on the road, we keep the place of that report for at most 24 hours. To load chargers, the app requests a section of the map from the Dutch National Road Traffic Data Portal (NDW). NDW sees your IP address and that map area. The map and search are provided by Apple. When you enter an address for Home or Work, Apple looks up the place.
+
+Notifications
+If you turn on notifications, our server stores a notification token for your device, the chargers you follow and the days and times you choose, with the app version and device type. No name, email address or location is stored with it. When you turn notifications off in the app, we delete this. Devices that have not been in touch for 180 days are deleted automatically. The notification itself is delivered by Apple.
+
+Prices and busy times
+To show a price or expected busy times, the app requests them from our server. We do not store which charger you looked at.
+
+Camera
+We use the camera only to scan a QR code or charger number, and only when you open the scanner. The image stays on your device. Only the text from the code goes to our server, to look up the charger. We do not store that text.
+
+Route planner
+Your car, battery level and charging stops are calculated on your device and stay there. The app requests the route from Apple Maps. To find fast chargers, the app sends a simplified line of the route to our server. We do not store it.
+
+Navigating
+When you start a route, your start, stops and destination go to our server, which requests the route from FOSSGIS, a non-profit association in Germany. FOSSGIS sees our server, not your device. During the trip the app requests traffic along your route every few minutes. We do not store your route or location. The app may ask Apple for the expected travel time. The app only uses your location with the screen off while navigation or Meerijden is running.
+
+Meerijden (alerts without a route)
+About every minute or every 4 kilometres, the app sends your position and direction to our server, which returns nearby traffic. We do not store your position.
+
+Reporting what you see
+For a report on the road we store the type, place, direction and time, with a code that cannot be traced back to you. The same applies when you confirm a report by someone else. Others see the type, place, time and number of reporters. We delete the report after 24 hours. To prevent abuse we use an encrypted form of your IP address that changes every day.
+
+Searching along the route and parking
+Searching for coffee or a supermarket along your route goes through Apple. When you look for a car park, we send the place where you search to our server. We do not store who searched for what. Only your device remembers where your car is.
+
+Reporting a fault
+For a report we store which charger it is about, what is wrong and when you reported it. A code prevents one person from being counted twice. That code differs per charger and cannot be traced back to you. Others only see the type of fault, the number of reports and the time. We delete the report after 30 days. To prevent abuse we keep an encrypted form of your IP address for at most two days.
+
+Your rights
+Would you like to know what we hold about your device, or have it deleted? Contact us at https://lrvdlinden.app/contact. You can also file a complaint with the Dutch Data Protection Authority.
