@@ -256,5 +256,11 @@ De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.standr` (`socia
 - `Routevrij/CarPlay/`: aanvraag bij Apple voor CarPlay-navigatie per datum (zip én uitgepakte map).
   2027-01-01: antwoorden voor het aanvraagformulier (Engels), uitleg in het Nederlands en drie beelden. Alleen nodig als CarPlay Navigation App niet bij de App ID staat. Bron: `docs/carplay-aanvraag.md` in LRvdLinden/app.lrvdlinden.routevrij.
 
+## Paalvinder
+- `Paalvinder/Socials/`: reel, GIF, banners en postteksten per datum (zip én uitgepakte map).
+  2027-01-01: Instagram-reel (1080×1920, 32 s) met omslag, dezelfde film als Facebook-video (1080×1350) en GIF (540×675), banners "Weet altijd waar je staat" voor Instagram/Facebook en story, en `posts.md`. Nederlands, voor na de goedkeuring in de App Store. Bron: `social/paalvinder-2027-01-01/` in LRvdLinden/app.lrvdlinden.hectometerpaal.
+- `Paalvinder/OG/`: OG-afbeeldingen van hectometerpaal.lrvdlinden.app per datum (zip én uitgepakte map).
+  2027-01-01: homepage, nu op de weg, waar ben ik, alle wegen en Android, alleen Nederlands, 1200×630. Bron: `web/og/` en `tools/og.py` in de app-repo.
+
 ## Martijn Poppen
 - `Martijn Poppen/OG/`: OG-afbeeldingen van homey.martijnpoppen.nl (Homey-apps van Martijn Poppen) per datum. `MartijnPoppen-OG-2026-12-30.zip`: homepage en 22 app-pagina's, elk in NL en EN, 1200 × 630 JPG, met README (pagina, taal, alt-tekst). Bron: `scripts/make_og.py` in `LRvdLinden/web-martijn-poppen`.

@@ -1,0 +1,106 @@
+<!doctype html>
+<!--
+© 2027 PixelForges. Alle rechten voorbehouden.
+Deze code (geheel of gedeeltelijk) is eigendom van PixelForges en mag niet
+worden gekopieerd, hergebruikt, aangepast of verspreid zonder voorafgaande
+schriftelijke toestemming.
+Toestemming aanvragen: https://pixelforges.nl (contactformulier) of hallo@pixelforges.nl
+
+© 2027 PixelForges. All rights reserved.
+This code (in whole or in part) is the property of PixelForges and may not be
+copied, reused, modified or distributed without prior written permission.
+Request permission: https://pixelforges.nl (contact form) or hallo@pixelforges.nl
+-->
+<html lang="nl"><meta charset="utf-8"><title>Paalvinder, uitlegfilm</title>
+<style>
+@font-face{font-family:O;font-weight:400;src:url(../../../web/assets/fonts/overpass-400.woff2)}
+@font-face{font-family:O;font-weight:600;src:url(../../../web/assets/fonts/overpass-600.woff2)}
+@font-face{font-family:O;font-weight:800;src:url(../../../web/assets/fonts/overpass-800.woff2)}
+@font-face{font-family:O;font-weight:900;src:url(../../../web/assets/fonts/overpass-900.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}body{background:#000}
+#film{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:O;color:#fff}
+#film.kort{height:1350px}
+.s,.bg{position:absolute;inset:0}
+.kop{position:absolute;left:70px;right:70px;top:262px;text-align:center}.kort .kop{top:70px}
+.kop h1{font-weight:900;font-size:100px;line-height:1.02;letter-spacing:-.015em}.kop h1 span{display:block}
+.kop p{font-weight:600;font-size:42px;margin-top:14px;line-height:1.25}
+.v{position:absolute;left:0;width:1080px;top:620px;height:950px}.kort .v{top:400px}
+#weg{position:absolute;left:0;right:0;top:1400px;bottom:0;background:#2E3432;overflow:hidden}.kort #weg{top:1160px}
+#weg .rand{position:absolute;left:0;right:0;top:0;height:16px;background:#3DBE76}
+#weg i{position:absolute;top:112px;width:120px;height:13px;background:#fff}
+#auto{position:absolute;width:430px;top:1262px;left:0}.kort #auto{top:1022px}
+.bord{position:absolute;left:50%;transform-origin:50% 100%;background:#00703C;border-radius:.13em;padding:.055em;color:#fff;font-size:400px;width:1.9em}
+.bord>div{border:.03em solid #fff;border-radius:.1em;padding:.1em .12em .03em;height:1.16em;position:relative}
+.bord .r{display:flex;align-items:center;gap:.12em;font-weight:800}
+.bord .w{background:#C8102E;border:.02em solid #fff;border-radius:.06em;font-size:1em}.bord .w b{display:block;font-size:.24em;line-height:1;padding:.32em .38em .18em;font-weight:800}
+.bord .k{font-size:.27em;padding-top:.1em;line-height:1}
+.bord .g{font-weight:800;line-height:.9;letter-spacing:-.02em;text-align:center;font-size:.72em;margin-top:.1em}
+.paal{position:absolute;width:26px;background:#A7ADAA}
+.kaart{position:absolute;background:#fff;color:#1F2625;border-radius:40px}
+mark{background:none;color:inherit}
+.tel{position:absolute;background:#10181A;padding:14px;border-radius:78px;overflow:hidden}.tel img{display:block;width:100%;border-radius:64px}
+.rij{display:flex;align-items:center;gap:26px}
+.matrix{width:150px;height:150px;border-radius:22px;background:#0B0E0D;display:grid;place-items:center}
+.matrix b{width:118px;height:118px;border-radius:50%;border:11px solid #E4362A;display:grid;place-items:center;font-size:54px;font-weight:800;color:#fff;padding-top:8px}
+.badges{display:flex;justify-content:center;gap:26px}.badges img{height:104px;width:auto;display:block}
+</style>
+<div id="film"></div>
+<script>
+const F=document.getElementById('film'); if(new URLSearchParams(location.search).has('kort'))F.className='kort';
+const kl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), uit=x=>1-Math.pow(1-kl(x),3), inuit=x=>{x=kl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}, veer=x=>{x=kl(x);return 1+1.9*Math.pow(x-1,3)+.9*Math.pow(x-1,2)};
+const bord=(id,px,extra='')=>`<div class="bord" id="${id}" style="font-size:${px}px;margin-left:${-px*.95}px;${extra}"><div><div class="r"><span class="w"><b>A1</b></span><span class="k">Re</span></div><div class="g">86,5</div></div></div>`;
+const kop=(a,b,p='',k2='#FFC917')=>`<div class="kop"><h1><span>${a}</span><span style="color:${k2}">${b}</span></h1>${p?`<p>${p}</p>`:''}</div>`;
+const bel='<svg width="62" height="62" viewBox="0 0 24 24" fill="#fff"><path d="M12 22a2.2 2.2 0 0 0 2.2-2H9.8A2.2 2.2 0 0 0 12 22Zm7-6v-5.2c0-3.3-1.9-6-5-6.7V3.4a2 2 0 0 0-4 0v.7c-3.1.7-5 3.4-5 6.7V16l-2 2v1h18v-1Z"/></svg>';
+const T=32, S=[
+ {a:0,b:4.4,bg:'#14211C',h:kop('Pech langs','de snelweg?','Weet jij waar je staat?')+`<div class="v"><div class="paal" style="left:690px;top:330px;height:452px"></div><div class="paal" style="left:890px;top:330px;height:452px"></div>${bord('b1',210,'left:803px;top:106px')}</div>`},
+ {a:4.4,b:9.4,bg:'#D5E8DE',k:'#1F2625',h:kop('Paalvinder','weet het meteen','Het bord springt mee terwijl je rijdt','#00703C')+`<div class="v"><div class="paal" style="left:330px;top:470px;height:312px"></div><div class="paal" style="left:724px;top:470px;height:312px"></div>${bord('b2',385,'top:6px')}<div class="kaart" id="chip" style="left:540px;width:470px;top:556px;padding:26px 30px 20px;text-align:center;border-radius:30px;font-size:42px;font-weight:800">Lieren<div style="font-weight:600;font-size:33px;color:#4B5552">Richting Duitsland</div></div></div>`},
+ {a:9.4,b:15,bg:'#C8102E',h:kop('Bel je 112?','Lees dit voor','Dan weten ze precies waar je bent')+`<div class="v"><div class="kaart" id="lees" style="left:80px;width:920px;top:24px;padding:58px 62px 44px"><div style="font-size:36px;font-weight:600;color:#4B5552;margin-bottom:18px">Zeg dit aan de telefoon</div><div id="zin" style="font-size:70px;line-height:1.2;font-weight:800"></div></div></div>`},
+ {a:15,b:20.4,bg:'#FFC917',k:'#1F2625',h:kop('File verderop?','Je krijgt een seintje','Voor je eigen wegen en vaste ritten','#1F2625')+`<div class="v"><div class="kaart" id="m1" style="left:70px;width:940px;top:30px;padding:38px 42px 30px"></div><div class="kaart" id="m2" style="left:70px;width:940px;top:262px;padding:38px 42px 30px"></div><div class="rij" id="mx" style="position:absolute;left:291px;top:530px;gap:24px"><div class="matrix"><b>70</b></div><div class="matrix"><b>70</b></div><div class="matrix"><svg width="92" height="92" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="square"><path d="M19 5 6 18M6 8v10h10"/></svg></div></div></div>`},
+ {a:20.4,b:24.4,bg:'#00703C',h:kop('Geen bereik?','Werkt gewoon','Alle 160.000 palen zitten in de app')+`<div class="v"><div class="tel" id="t1" style="left:270px;top:10px;width:540px"><img src="nu.png"></div><div class="kaart rij" id="nb" style="left:560px;top:430px;padding:24px 34px 20px 28px;border-radius:30px;gap:20px;font-size:38px;font-weight:800;color:#1F2625"><svg width="62" height="62" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2.4" stroke-linecap="round"><path d="M4 20v-3M9 20v-6M14 20v-9M19 20V8" opacity=".35" stroke="#1F2625"/><path d="M3 4l18 17"/></svg><span style="padding-top:8px">Geen internet</span></div></div>`},
+ {a:24.4,b:27.8,bg:'#14211C',h:kop('Ook op het scherm','van je auto','Met Android Auto')+`<div class="v"><div id="au" style="position:absolute;left:60px;top:70px;width:960px;background:#000;padding:20px;border-radius:44px"><img src="auto.png" style="display:block;width:100%;border-radius:28px"></div></div>`},
+ {a:27.8,b:T+1,bg:'#00703C',h:`<div class="v" id="slot" style="text-align:center"><img id="ic" src="../../../web/assets/icoon.svg" style="position:absolute;left:400px;top:-290px;width:280px;border-radius:64px;outline:5px solid rgba(255,255,255,.35)"><h1 style="position:absolute;top:30px;width:100%;font-size:128px;font-weight:900;line-height:1">Paalvinder</h1><p style="position:absolute;top:180px;width:100%;font-size:58px;font-weight:800;color:#FFC917">Weet altijd waar je staat</p><p style="position:absolute;top:268px;width:100%;font-size:42px;font-weight:600">Gratis en zonder reclame</p><div class="badges" id="bd" style="position:absolute;top:370px;width:100%"><img src="../../../web/assets/app-store-nl.svg"><img src="../../../web/assets/android-knop.svg"></div><p id="url" style="position:absolute;top:520px;width:100%;font-size:44px;font-weight:800">hectometerpaal.lrvdlinden.app</p></div>`}];
+F.innerHTML=S.map((s,i)=>`<div class="bg" id="g${i}" style="background:${s.bg}"></div>`).join('')+`<div id="weg"><div class="rand"></div>${Array.from({length:7},()=>'<i></i>').join('')}</div>`
+ +`<svg id="auto" viewBox="0 0 430 170"><path d="M22 128c-8 0-12-5-12-13V92c0-12 8-20 22-22l52-7 48-40c8-7 18-10 29-10h92c13 0 24 5 32 14l38 39 66 11c19 3 31 15 31 32v8c0 7-5 11-12 11Z" fill="#FFC917"/><path d="M110 62l37-31c5-4 11-6 17-6h38v40Zm106 3V25h36c9 0 16 3 22 9l28 31Z" fill="#14211C"/><path d="M10 84h20v17H10Z" fill="#E4362A"/><path d="M396 88h24v15h-20Z" fill="#fff"/><g id="kn" fill="#FF8A00"><circle cx="18" cy="110" r="11"/><circle cx="413" cy="112" r="11"/><circle cx="18" cy="110" r="30" opacity=".35"/><circle cx="413" cy="112" r="17" opacity=".35"/></g><g id="w1"><circle cx="98" cy="128" r="37" fill="#10181A"/><circle cx="98" cy="128" r="18" fill="#C9D0CD"/><path d="M98 112v32M82 128h32" stroke="#5C6663" stroke-width="5"/></g><g id="w2"><circle cx="330" cy="128" r="37" fill="#10181A"/><circle cx="330" cy="128" r="18" fill="#C9D0CD"/><path d="M330 112v32M314 128h32" stroke="#5C6663" stroke-width="5"/></g></svg>`
+ +S.map((s,i)=>`<div class="s" id="s${i}" style="color:${s.k||'#fff'}">${s.h}</div>`).join('');
+const $=q=>document.querySelector(q), st=(q,o)=>{const e=typeof q==='string'?$(q):q;for(const k in o)e.style[k]=o[k]};
+const melding=(kop,plek)=>`<div class="rij"><span style="background:#00703C;border-radius:26px;width:110px;height:110px;display:grid;place-items:center;flex:none">${bel}</span><div><div style="font-weight:800;font-size:48px">${kop}</div><div style="font-weight:600;font-size:36px;color:#4B5552">${plek}</div></div></div>`;
+$('#m1').innerHTML=melding('Ongeval op de A1','Bij paal Re 88,3, Apeldoorn'); $('#m2').innerHTML=melding('File van 1,4 km','Ongeveer 9 minuten vertraging');
+const Z=[['Ik ben op de',0],['A1,',1],['rechterrijbaan,',1],['hectometerpaal',0],['86,5,',1],['richting Duitsland.',0],['Dat is bij Lieren.',0]];
+$('#zin').innerHTML=Z.map(([w,n])=>`<mark data-n="${n}" style="display:inline-block;border-radius:12px;padding:8px 10px 0;margin-left:-10px;margin-right:10px">${w}</mark>`).join('');
+/* afgelegde weg in pixels: rijdt, staat stil bij 2,4 s, rijdt vanaf scène 2 weer en stopt bij paal 86,5 */
+function snelheid(t){if(t<1.5)return 900;if(t<2.5)return 900*(1-(t-1.5));if(t<4.4)return 0;if(t<5)return 1100*(t-4.4)/.6;if(t<7)return 1100;if(t<7.8)return 1100*(1-(t-7)/.8);if(t<15)return 0;if(t<16)return 700*(t-15);if(t<27.8)return 700;if(t<29)return 700*(1-(t-27.8)/1.2);return 0}
+const WEG=[0];for(let i=1;i<=(T+1)*100;i++)WEG[i]=WEG[i-1]+snelheid(i/100)/100;
+function zet(t){
+ const km=WEG[Math.min(WEG.length-1,Math.round(t*100))];
+ S.forEach((s,i)=>{const v=t>=s.a-.3&&t<s.b+.1, e=uit((t-s.a)/.45), x=kl((t-s.b+.28)/.28), d=$('#s'+i);
+  st('#g'+i,{display:t>=s.a-.3&&t<s.b+.3?'block':'none',clipPath:i?`circle(${inuit((t-s.a+.3)/.6)*2300}px at 300px ${F.className?1160:1400}px)`:'none'});
+  st(d,{display:v?'block':'none',opacity:i?Math.min(kl((t-s.a)/.25),i<S.length-1?1-x:1):1-x});
+  const k=d.querySelector('.kop'); if(k){const r=k.children[0].children; [r[0],r[1],k.children[1]].forEach((n,j)=>{if(n){const q=i?uit((t-s.a-j*.14)/.5):1;st(n,{transform:`translateY(${(1-q)*50}px)`,opacity:q})}})}});
+ document.querySelectorAll('#weg i').forEach((n,i)=>st(n,{left:(((i*240-km)%1680)+1680)%1680-240+'px'}));
+ const stil=(t>2.3&&t<4.4)||(t>8.9&&t<15); const ax=t<15?70:t<27.8?70:70+Math.pow(Math.max(0,t-27.8),2)*700;
+ const p8=uit((t-.1)/1); st('#auto',{left:(ax-(1-p8)*520)+'px',transform:`translateY(${snelheid(t)>200?Math.sin(t*22)*2.2:0}px)`});
+ ['#w1','#w2'].forEach((q,i)=>$(q).setAttribute('transform',`rotate(${km*1.5%360} ${i?330:98} 128)`)); st('#kn',{opacity:stil&&(t*1.45%1)<.55?1:0});
+ /* scène 1: bord met steeds andere getallen, daarna een vraagteken */
+ const g=$('#b1 .g'); g.textContent=t<2.3?'':'?'; st('#b1',{transform:`scale(${t<2.3?1:.94+.06*veer((t-2.3)/.5)})`}); $('#b1 .k').textContent=''; $('#b1 .w').style.visibility='hidden';
+ st('#s0 .v',{transform:`translateX(${Math.max(0,1-uit((t-.2)/2.3))*900}px)`});
+ /* scène 2 */
+ const n2=kl((t-4.9)/2.9); $('#b2 .g').textContent=((861+Math.floor(4*n2+.02))/10).toFixed(1).replace('.',',');
+ const stap=(4*n2)%1, pop=n2>=1?uit((t-7.8)/.35):1; st('#b2',{transform:`scale(${(.6+.4*veer((t-4.5)/.6))*(n2>=1?1+.05*Math.sin(Math.PI*pop):1)})`}); st('#chip',{transform:`translateY(${(1-uit((t-7.9)/.5))*60}px)`,opacity:uit((t-7.9)/.4)});
+ /* scène 3 */
+ st('#lees',{transform:`translateY(${(1-uit((t-9.7)/.5))*160}px)`,opacity:kl((t-9.7)/.25)});
+ document.querySelectorAll('#zin mark').forEach((m,i)=>{const q=kl((t-10.2-i*.42)/.25);st(m,{color:`rgba(31,38,37,${.22+.78*q})`,background:m.dataset.n==='1'?`rgba(255,201,23,${q})`:'none'})});
+ /* scène 4 */
+ [['#m1',15.5],['#m2',16.5]].forEach(([q,a])=>{const v=(t-a)/.55;st(q,{transform:`translateY(${(1-veer(v))*-120}px) scale(${.94+.06*uit(v)})`,opacity:kl(v*3)})});
+ document.querySelectorAll('#mx .matrix').forEach((m,i)=>{const q=(t-17.5-i*.16)/.4;st(m,{opacity:kl(q*2),transform:`scale(${.7+.3*veer(q)})`})});
+ /* scène 5 en 6 */
+ st('#t1',{transform:`translateY(${(1-uit((t-20.6)/.7))*700}px)`}); {const q=(t-21.7)/.45;st('#nb',{opacity:kl(q*3),transform:`scale(${.8+.2*veer(q)})`})}
+ st('#au',{transform:`translateY(${(1-uit((t-24.6)/.6))*300}px)`,opacity:kl((t-24.6)/.2)});
+ /* slot */
+ st('#ic',{transform:`scale(${.5+.5*veer((t-28)/.6)})`,opacity:kl((t-28)/.2)});
+ [...$('#slot').children].slice(1).forEach((n,i)=>{const q=uit((t-28.3-i*.22)/.5);st(n,{opacity:q,transform:`translateY(${(1-q)*40}px)`})});
+ st('#auto',{opacity:t>=9.25&&t<27.9?0:1,zIndex:2});
+}
+window.zet=zet;window.DUUR=T;
+if(!new URLSearchParams(location.search).has('render')){const z=Math.min(innerHeight/F.offsetHeight,1);F.style.zoom=z;const b=performance.now();(function l(n){zet(((n-b)/1000)%T);requestAnimationFrame(l)})(b)}else zet(0);
+</script>
+</html>
