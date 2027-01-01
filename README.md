@@ -246,6 +246,7 @@ De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.standr` (`socia
 ## Routevrij
 - `Routevrij/AppStore/`: App Store-pakketten (zip én uitgepakte map).
   2027-01-01: versie 1.0.0 (build 1), in de stijl van Laadvrij. Beelden en teksten in het Nederlands en Duits voor iPhone 6,3" (1206×2622), 6,1" (1179×2556), iPad 13" (2064×2752) en Apple Watch (416×496), gemaakt van echte simulatoropnames; productpagina-beelden (header en zoekresultaten); privacy, app-info en reviewnotities (Engels). Bron: `AppStore/` in LRvdLinden/app.lrvdlinden.routevrij.
+  2027-01-01-2: versie 1.0.0 (build 2). Beelden vernieuwd met de kaartknoppen en het hele routescherm, Watch-beelden in een Ultra 3 met tekst (422×514), privacytekst bijgewerkt.
 - `Routevrij/OG/`: OG-afbeeldingen van routevrij.lrvdlinden.app per datum (zip én uitgepakte map).
   2027-01-01: homepage, Android, support en privacy, in het Nederlands en Engels, 1200×630. Bron: `tools/og.py` in LRvdLinden/app.lrvdlinden.routevrij, gepubliceerd in `website/og/`.
 - `Routevrij/CarPlay/`: aanvraag bij Apple voor CarPlay-navigatie per datum (zip én uitgepakte map).

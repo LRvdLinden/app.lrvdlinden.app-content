@@ -1,0 +1,42 @@
+WHAT THE APP DOES
+Routevrij is a free turn-by-turn navigation app for car, bike and walking, aimed at the Netherlands, Belgium and Germany. It has no account, no ads and no tracking. The app is in English, Dutch, German and French and follows the device language.
+
+HOW TO TEST
+No login is required.
+1. Open the app and tap "Continue" twice in the welcome screens. On the last screen tap "Use my location" or "Not now".
+2. Tap "Where to?", type an address, for example "Kamp 12 Amersfoort", and tap a result. Allow location.
+3. Choose one of the suggested routes and tap "Start navigation". Any address you can reach by road works, also outside the Netherlands. The voice and lanes start when you move; in the simulator use a simulated drive.
+4. During a trip: the speaker button turns the voice off or on, "Report" opens the road reports, and "…" has more options such as adding a stop.
+5. Lock the device to see the Live Activity with the next turn.
+6. "Drive along" on the start screen gives alerts without a route.
+7. Settings > "Navigation": icon, routes, voice and warnings. Settings > "Your privacy": what leaves the phone, and "Erase all".
+8. Apple Watch: start a trip on the iPhone and open Routevrij on the Watch to see the next turn.
+
+EXPECTED EMPTY STATES
+- Live traffic covers the Netherlands, Flanders (northern Belgium) and German motorways. Elsewhere there is none.
+- Road reports work in the Netherlands, Belgium and Germany. The app is new, so there may be none nearby.
+- Car parks with free spaces are available in the Netherlands only.
+
+SPEED CAMERAS (GUIDELINE 1.4.4)
+Speed camera warnings are off by default and only work inside the Netherlands, where they are legal. Our server returns none elsewhere. When turning them on, the app explains the rules in Germany, France and Switzerland. The app has no DUI or alcohol checkpoints: no category, no data and no way to report one.
+
+ROAD REPORTS
+Seven fixed types: speed check (Netherlands only), traffic jam, accident, stopped car, something on the road, poor visibility, slippery road. No free text, photos, names or contact between users. Others confirm or reject a report. All are deleted within 24 hours. Rate limits apply.
+
+DATA SOURCES
+Routes: OpenStreetMap via FOSSGIS. Traffic: open data of NDW (Netherlands), Autobahn GmbH (Germany) and Vlaams Verkeerscentrum (Flanders). Parking: RDW. Map and search: MapKit. The app is independent and not affiliated with any government body.
+
+PERMISSIONS
+- Location, while using the app: to navigate. The app opens without it, but cannot navigate from your position.
+- Background location and audio: only during a trip or "Drive along" that the user started, for guidance with the screen off. Both stop with "Stop", a trip also on arrival.
+- Positions for routes and traffic go to our server without a device identifier and are not stored. Only the place of a road report is, for at most 24 hours.
+- Microphone and speech recognition: only to speak a destination in the car.
+- Notifications: for a departure reminder the user sets.
+
+PURCHASES
+None. No ads.
+
+OTHER
+- CarPlay uses the navigation entitlement (carplay-maps). The window draws only the map; guidance uses CPManeuver.
+- The app may ask for a rating at a calm moment, at most once a week, with requestReview.
+- Settings has a link to the developer's website.

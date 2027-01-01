@@ -1,0 +1,39 @@
+Routevrij zeigt dir den Weg und vergisst, wo du warst. Du navigierst mit Stimme, Fahrstreifen und Live-Verkehr, ohne Konto, ohne Werbung und ohne Tracking.
+
+NAVIGIEREN
+• Fahr zu jeder Adresse in Europa, mit Stimme und Fahrstreifen
+• Wähle aus bis zu drei Routen und meide Autobahnen, Maut oder Fähren
+• Füge bis zu neun Stopps hinzu und zieh sie in die richtige Reihenfolge
+• Trag Zuhause und Arbeit ein und fahr mit einem Tipp los
+• Navigiere auch mit dem Rad oder zu Fuß
+• Gib an, wann du da sein willst, und lass dich erinnern, wenn du losmusst
+
+UM DEN STAU HERUM
+• Sieh Staus, Unfälle, Baustellen und offene Brücken
+• Spart ein anderer Weg mindestens 3 Minuten, schlägt Routevrij ihn vor oder fährt um
+• Melde selbst einen Stau, einen Unfall oder ein stehendes Auto und sieh, was andere melden
+• Nutze Mitfahren, wenn du den Weg kennst und trotzdem gewarnt werden willst
+
+WENN DU DA BIST
+• Merke dir, wo dein Auto steht, und lauf später einfach zurück
+• Finde in den Niederlanden Parkhäuser am Ziel, mit freien Plätzen, wenn sie bekannt sind
+
+AUCH OHNE DIE APP ZU ÖFFNEN
+• Deine Fahrt auf dem Sperrbildschirm und in der Dynamic Island
+• Jedes Abbiegen auf deiner Apple Watch, mit einem Tippen am Handgelenk
+• Tasten für das Kontrollzentrum, ab iOS 18
+• Siri: „Navigiere nach Hause mit Routevrij“
+• CarPlay: Navigiere auf dem Bildschirm deines Autos und sag, wohin du möchtest
+
+GUT ZU WISSEN
+• Live-Verkehr gibt es auf deutschen Autobahnen, in den Niederlanden und in Flandern. Auf anderen deutschen Straßen sind diese Daten nicht frei verfügbar
+• In Deutschland warnt die App nicht vor Blitzern, denn das ist verboten. Nur in den Niederlanden kannst du sie einschalten
+• In der Schweiz kann schon das Mitführen einer App mit Blitzerwarnung für andere Länder ein Problem sein. Lösche Routevrij, bevor du dorthin fährst
+• Verkehrsschilder gehen immer vor. Navigieren mit ausgeschaltetem Bildschirm nutzt deinen Standort und braucht mehr Akku
+• Für eine neue Route, Verkehr und Meldungen brauchst du Internet
+• Die App gibt es auf Deutsch, Niederländisch, Französisch und Englisch
+
+DATENSCHUTZ
+Zuhause, Arbeit, Favoriten, Fahrten und dein Parkplatz liegen nur auf deinem Gerät. Für Route und Verkehr geht dein Standort an unseren Server, ohne Gerätekennung. Wir speichern ihn nicht. Karte und Suche kommen von Apple. Meldest du etwas auf der Straße, speichern wir Art, Ort, Richtung und Zeit höchstens 24 Stunden, mit einem Code, der sich täglich ändert. In der App siehst du unter Deine Privatsphäre genau, was dein Handy verlässt.
+
+Weitere Apps des Entwicklers: https://lrvdlinden.app

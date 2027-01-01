@@ -1,0 +1,29 @@
+Datenschutzerklärung von Routevrij (iPhone, iPad, Apple Watch)
+Stand: 1. Januar 2027
+
+Kurz gesagt
+Die App hat keine Konten, keine Werbung und keine Statistiken über dich. Auf dieser Website zählen wir nur, wie oft eine Seite angesehen wird, ohne zu wissen, von wem. Wir folgen dir nicht und verkaufen nichts. PixelForges in den Niederlanden macht die App und ist für diese Daten verantwortlich.
+
+Auf deinem Gerät
+Zuhause und Arbeit, Favoriten, letzte Ziele, gespeicherte Routen, deine Fahrten, dein Parkplatz und deine Einstellungen stehen nur auf deinem eigenen Gerät. Du löschst sie in der App unter Einstellungen, Deine Privatsphäre.
+
+Eine Route
+Für eine Route gehen Startpunkt, Fahrtrichtung, Stopps und Ziel an unseren Server. Er fragt die Route bei FOSSGIS ab, einem Verein in Deutschland. FOSSGIS sieht unseren Server und nicht dein Gerät. Es geht keine Gerätekennung mit. Wir speichern die Route nicht. Wir zählen nur, wie viele Routen pro Tag abgefragt werden.
+
+Verkehr und Mitfahren
+Während der Fahrt geht alle paar Minuten der Rest deiner Route an unseren Server, der die Staus dazu sucht. Beim Mitfahren sind es dein Standort und deine Fahrtrichtung, etwa jede Minute. Wir speichern das nicht.
+
+Karte und Suche auf iPhone, iPad und Apple Watch
+Karte und Suche kommen von Apple. Apple sieht, was du suchst, deine IP-Adresse und welchen Kartenausschnitt du ansiehst. Ein Standort, den deine Watch nutzt, bleibt auf der Watch.
+
+Spracheingabe im Auto
+Mit CarPlay kannst du sagen, wohin du möchtest. Dein iPhone macht daraus selbst Text. Geht das nicht, übernimmt es Apple. Auf Android macht das der Sprachdienst deines Autos oder Handys. Wir bekommen keinen Ton.
+
+Eine Meldung
+Meldest du etwas, speichern wir Art, Ort, Fahrtrichtung und Zeit. Dazu gehört ein Code, der sich täglich ändert, damit niemand doppelt zählt. Außerdem zählen wir Meldungen pro IP-Adresse in verschlüsselter Form. Nach spätestens 24 Stunden ist alles gelöscht. Meldet jemand ständig Unsinn, können wir den Code 30 Tage sperren. Andere sehen nur Art, Ort, Zeit und Anzahl.
+
+Deine IP-Adresse
+Bei jeder Anfrage sieht unser Server deine IP-Adresse, wie jeder Server im Internet. Wir speichern sie nicht bei deiner Route. Unser Hoster kann sie kurz in einem technischen Protokoll festhalten, um Störungen und Missbrauch zu beheben.
+
+Deine Rechte
+Du darfst fragen, welche Daten wir von dir haben, und sie löschen lassen. Meist finden wir nichts, weil wir nichts mit dir verbinden. Du kannst dich bei einer Datenschutzbehörde beschweren, zum Beispiel bei der niederländischen Autoriteit Persoonsgegevens. Fragen stellst du über https://lrvdlinden.app/contact
