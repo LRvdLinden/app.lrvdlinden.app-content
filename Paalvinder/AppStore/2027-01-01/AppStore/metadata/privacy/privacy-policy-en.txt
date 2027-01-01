@@ -1,0 +1,11 @@
+Privacy of Paalvinder
+
+Paalvinder has no account, no ads and no tracking.
+
+Your location stays on your device. The app finds the nearest marker there. For traffic, the app only requests data for the road you are on or looking at.
+
+If you turn on alerts, we store a random number, the roads and stretches you choose, the types of alerts, your app version and the code Apple uses to deliver the alert. That code also goes to stats.lrvdlinden.app, our own server, to tell you about a new version. If you turn alerts off, we delete your roads immediately. If you do not use the app for 200 days, everything is deleted automatically.
+
+Maps come from Apple. Apple receives your IP address and the part of the map you view.
+
+Questions? Go to https://lrvdlinden.app/contact. The full statement (in Dutch) is at https://hectometerpaal.lrvdlinden.app/privacy.

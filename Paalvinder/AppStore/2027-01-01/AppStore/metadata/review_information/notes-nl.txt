@@ -1,0 +1,25 @@
+Vertaling voor Léon, niet uploaden.
+
+WAT DE APP DOET
+Paalvinder is gratis en bedoeld voor automobilisten in Nederland. Langs Nederlandse wegen staat elke 100 meter een groen bordje. Hulpdiensten vragen naar het getal daarop. De app toont het dichtstbijzijnde bordje. De app is alleen in het Nederlands.
+
+TESTEN
+Inloggen is niet nodig.
+1. Open de app en ga met "Verder" door de vijf welkomstschermen. Het vierde vraagt of je meldingen wilt. Tik op het laatste scherm op "Gebruik mijn locatie" of "Nu niet".
+2. De app heeft een plek op een genummerde Nederlandse weg nodig. Gebruik in de simulator 52.18402, 6.00900. Het tabblad Nu toont dan A1 Re 86,5.
+3. Zonder die plek: open Kaart, zoek op "A1 86,5" en tik op het resultaat.
+4. Tik op Nu op "Hulp" voor de tekst en de belknoppen. Bel 112 niet als test.
+5. Meldingen: actuele gebeurtenissen. "Heel Nederland" toont alles. Bij "Mijn wegen" volg je een weg. "Stuur een testmelding" stuurt een proefbericht.
+6. Apple Watch: open Paalvinder op de Watch.
+
+LEGE SCHERMEN
+Buiten Nederland of naast een genummerde weg staat er een vraagteken op het bord en zegt de app dat. Verkeer heeft internet nodig, de palen niet. Op rustige momenten zijn er weinig meldingen.
+
+BRONNEN
+Palen, wegen en snelheden: Rijkswaterstaat. Verkeer: NDW. Kaart: MapKit. De app staat los van de overheid.
+
+TOESTEMMINGEN
+Locatie tijdens gebruik: het zoeken gebeurt op het toestel. Meldingen: nadat iemand op "Zet meldingen aan" tikt of ze later aanzet. De server bewaart dan een willekeurig nummer, de pushcode en de gekozen wegen.
+
+AANKOPEN
+Geen. Geen reclame.

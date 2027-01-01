@@ -1,0 +1,33 @@
+Paalvinder shows which Dutch hectometre marker you are at: the road, the carriageway and the number on the green sign. If you break down or have an accident, you can tell exactly where you are. The app itself is in Dutch.
+
+WHERE AM I
+• The sign updates as you drive
+• All 160,000 markers along Dutch A roads, N roads and provincial roads are in the app, so it also works offline
+• Share your spot with one tap
+
+HELP WHEN YOU BREAK DOWN
+• Read out what is on the screen: road, carriageway, marker and place
+• Call 112 or Rijkswaterstaat with one tap
+• See how to wait safely in three steps
+
+TRAFFIC ON YOUR ROAD
+• See traffic jams, accidents, closed lanes and open bridges, with the distance to each
+• On national roads, also see how busy it is and the signs above the road
+• Browse every 100 metres and search by road, marker or place
+
+ALERTS YOU CHOOSE
+• Follow a whole road or a regular stretch, on the days and times you drive
+• Choose what you want to be alerted about
+
+WITHOUT OPENING THE APP
+• Apple Watch: your marker on your wrist
+• Widgets with your marker and your roads
+
+YOUR LOCATION STAYS WITH YOU
+• The search runs on your device. Your location is not sent to our server
+• No account, no ads and no tracking
+
+GOOD TO KNOW
+• The app only works in the Netherlands and is in Dutch
+• A marker can be off when the data is wrong or GPS is weak. If you can see the sign itself, go by that
+• Paalvinder is not a government app. Markers and speed limits are open data from Rijkswaterstaat, traffic is open data from NDW

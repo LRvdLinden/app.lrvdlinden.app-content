@@ -1,0 +1,34 @@
+Paalvinder laat zien bij welke hectometerpaal je bent: de weg, de rijbaan en het getal op het groene bordje. Zo vertel je bij pech of een ongeval precies waar je staat.
+
+WAAR BEN IK
+• Het bord springt mee terwijl je rijdt
+• Alle 160.000 palen langs A-wegen, N-wegen en provinciale wegen zitten in de app, dus dit werkt ook zonder bereik
+• Deel je plek met één tik
+
+HULP BIJ PECH
+• Lees voor wat er in beeld staat: weg, rijbaan, paal en plaats
+• Bel met één tik 112 of Rijkswaterstaat
+• Zie in drie stappen hoe je veilig wacht
+
+VERKEER OP JE WEG
+• Zie files, ongevallen, dichte rijstroken en open bruggen, met de afstand erbij
+• Zie op rijkswegen ook de drukte en de matrixborden
+• Blader per 100 meter en zoek op weg, paal of plaats
+
+MELDINGEN DIE JIJ KIEST
+• Volg een hele weg of een vast traject, op de dagen en tijden dat jij rijdt
+• Kies zelf waarvoor je een seintje krijgt
+
+OOK ZONDER DE APP TE OPENEN
+• Apple Watch: je paal op je pols
+• Widgets met je paal en je wegen
+• Siri: “Bij welke paal ben ik in Paalvinder”
+
+JOUW LOCATIE BLIJFT BIJ JOU
+• Het zoeken gebeurt op je toestel. Je locatie gaat niet naar onze server
+• Geen account, geen reclame en geen tracking
+
+GOED OM TE WETEN
+• De app werkt alleen in Nederland
+• Bij een fout in de gegevens of zwakke gps kan een paal afwijken. Zie je het bordje zelf staan, ga dan daarop af
+• Paalvinder is geen app van de overheid. De palen en snelheden zijn open data van Rijkswaterstaat, het verkeer is open data van NDW

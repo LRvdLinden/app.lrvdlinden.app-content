@@ -1,0 +1,11 @@
+Privacy van Paalvinder
+
+Paalvinder heeft geen account, geen reclame en geen tracking.
+
+Je locatie blijft op je toestel. De app zoekt daar zelf de dichtstbijzijnde hectometerpaal. Voor verkeer vraagt de app alleen de gegevens op van de weg waar je bent of die je bekijkt.
+
+Zet je meldingen aan, dan bewaren we een willekeurig nummer, de wegen en trajecten die je kiest, de soort meldingen, je app-versie en de code waarmee Apple de melding bezorgt. Die code gaat ook naar stats.lrvdlinden.app, onze eigen server, voor bericht over een nieuwe versie. Zet je meldingen uit, dan wissen we je wegen meteen. Gebruik je de app 200 dagen niet, dan gaat alles vanzelf weg.
+
+Kaarten komen van Apple. Apple ontvangt je IP-adres en het deel van de kaart dat je bekijkt.
+
+Vragen? Ga naar https://lrvdlinden.app/contact. De volledige verklaring staat op https://hectometerpaal.lrvdlinden.app/privacy.

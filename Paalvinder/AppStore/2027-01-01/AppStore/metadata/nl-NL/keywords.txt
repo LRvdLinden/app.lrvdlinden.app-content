@@ -1,0 +1,1 @@
+snelweg,pech,file,verkeer,locatie,112,a1,n-weg,kilometer,wegnummer,bord,ongeval,route,gps

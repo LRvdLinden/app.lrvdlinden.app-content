@@ -1,0 +1,30 @@
+WHAT THE APP DOES
+Paalvinder is a free app for drivers in the Netherlands. Dutch roads have a small green sign every 100 metres (a "hectometerpaal"). Emergency services ask for the number on it. The app shows the nearest sign, so people can say where they are. The app is in Dutch only.
+
+HOW TO TEST
+No login is required.
+1. Open the app and go through the five welcome screens with "Verder". The fourth asks whether you want notifications ("Zet meldingen aan" or "Nu niet"). On the last screen tap "Gebruik mijn locatie" (use my location) or "Nu niet" (not now).
+2. The app needs a location on a Dutch numbered road. In the simulator or with a simulated location, use 52.18402, 6.00900. The tab "Nu" then shows A1 Re 86,5.
+3. Without that location: open the tab "Kaart" (map), type "A1 86,5" in the search field and tap the result. All details of that marker appear.
+4. On "Nu", tap "Hulp" (help) to see the text to read out and the call buttons. Please do not call 112 for testing; iOS asks for confirmation before any call.
+5. Tab "Meldingen" (alerts): live incidents. "Heel Nederland" shows the whole country. "Mijn wegen" lets you follow a road and turn on notifications. "Stuur een testmelding" sends a test push.
+6. Apple Watch: open Paalvinder on the Watch to see the marker at your wrist.
+
+EXPECTED EMPTY STATES
+- Outside the Netherlands, or away from a numbered road, the sign shows a question mark and the app says so. This is not an error.
+- Live traffic needs an internet connection. The markers work offline.
+- At quiet times there may be few incidents.
+
+DATA SOURCES
+Roads, markers and speed limits: open data of Rijkswaterstaat. Traffic: open data of NDW. Map: MapKit. The app is independent and not affiliated with any government body. This is stated in the description and the sources are listed in the app.
+
+PERMISSIONS
+- Location while using the app: to find the nearest marker. The lookup runs on the device and the location is not sent to our server. Without permission, search and map still work.
+- Notifications: asked after the user taps "Zet meldingen aan" in the welcome screens or turns alerts on later. They are optional. Our server then stores a random number, the push token and the chosen roads.
+
+PURCHASES
+None. No ads.
+
+OTHER
+- The app may ask for a rating at a calm moment, at most once a week, with requestReview.
+- Settings has a link to the developer's website.
