@@ -243,5 +243,11 @@ De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.standr` (`socia
 - `Laadvrij/CarPlay/`: aanvraag bij Apple voor CarPlay-navigatie per datum (zip én uitgepakte map).
   2026-12-30: antwoorden voor het aanvraagformulier (Engels) en drie screenshots: rijstroken en afritten, live verkeer en omleiden, routekeuze en laadstops. Bron: LRvdLinden/app.lrvdlinden.laadvrij, uitleg in `ios/CARPLAY.md`.
 
+## Routevrij
+- `Routevrij/OG/`: OG-afbeeldingen van routevrij.lrvdlinden.app per datum (zip én uitgepakte map).
+  2027-01-01: homepage, Android, support en privacy, in het Nederlands en Engels, 1200×630. Bron: `tools/og.py` in LRvdLinden/app.lrvdlinden.routevrij, gepubliceerd in `website/og/`.
+- `Routevrij/CarPlay/`: aanvraag bij Apple voor CarPlay-navigatie per datum (zip én uitgepakte map).
+  2027-01-01: antwoorden voor het aanvraagformulier (Engels), uitleg in het Nederlands en drie beelden. Alleen nodig als CarPlay Navigation App niet bij de App ID staat. Bron: `docs/carplay-aanvraag.md` in LRvdLinden/app.lrvdlinden.routevrij.
+
 ## Martijn Poppen
 - `Martijn Poppen/OG/`: OG-afbeeldingen van homey.martijnpoppen.nl (Homey-apps van Martijn Poppen) per datum. `MartijnPoppen-OG-2026-12-30.zip`: homepage en 22 app-pagina's, elk in NL en EN, 1200 × 630 JPG, met README (pagina, taal, alt-tekst). Bron: `scripts/make_og.py` in `LRvdLinden/web-martijn-poppen`.

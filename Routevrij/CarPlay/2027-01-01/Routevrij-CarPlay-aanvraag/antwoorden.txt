@@ -1,0 +1,52 @@
+APP TYPE
+Navigation (turn-by-turn directions)
+
+
+TELL US ABOUT YOUR APP.
+Routevrij (app.lrvdlinden.routevrij, team EU3UY476T6) is a free turn-by-turn navigation app for iPhone, iPad and Apple Watch. It guides drivers in the Netherlands, Belgium and Germany with spoken directions, lane guidance and live traffic, in Dutch, German, French and English.
+
+Navigation is the app's only purpose. The driver picks a destination, compares up to three routes and is guided there. Routevrij warns about traffic jams, accidents and hazards on the road and suggests another route when that saves time. Live traffic covers the Netherlands, Flanders and motorways in Germany.
+
+Privacy is what sets the app apart. There are no accounts, no ads, no analytics and no purchases. Route and traffic requests do not contain a device identifier, and we do not store routes.
+
+Our team (EU3UY476T6) received the CarPlay navigation entitlement on December 31, 2026 for our app Laadvrij (app.lrvdlinden.laadvrij). Routevrij is a separate app for all drivers, with the same navigation engine and CarPlay interface.
+
+
+WHAT SPECIFIC CARPLAY FEATURES DO YOU PLAN TO IMPLEMENT?
+In CarPlay the driver can:
+
+- Choose a destination from home, work, favorites and recent places, type an address, or say where to go.
+- Find a gas station, parking, a supermarket or a restaurant nearby.
+- Compare routes with travel time, delay, tolls and ferries, and start guidance.
+- Follow turn-by-turn directions with upcoming maneuvers, lane guidance, road names, arrival time and remaining distance.
+- Accept or decline a faster route.
+- Add a stop along the route, skip the next stop, mute the voice, show the route overview, pause or end the trip.
+- Drive without a destination and still be warned about what is ahead on the road.
+- Report a traffic jam, accident or hazard, and confirm whether a report is still correct.
+
+On iOS 17.4 and later the app provides navigation metadata (maneuver type, junction, exit and road name) so the vehicle can show guidance in the instrument cluster or head-up display. Lane metadata is added on iOS 18 and later.
+
+
+APP STORE URL (OPTIONAL)
+Leeg laten: de app staat nog niet in de App Store.
+
+
+SCREENSHOTS
+1-lane-guidance.jpg
+2-live-traffic-and-rerouting.jpg
+3-destinations-and-reports.jpg
+
+
+ALS APPLE OM MEER VRAAGT
+- The app is designed primarily for navigation and provides turn-by-turn directions with upcoming maneuvers.
+- The CarPlay window only draws the map. Maneuvers, lanes, estimates, alerts and buttons all use CarPlay templates.
+- Every CarPlay flow can be completed on the car's screen. The app never asks the driver to pick up iPhone.
+- Guidance stops immediately when mapTemplateDidCancelNavigation is called.
+- Voice prompts follow the audio session's promptStyle and stay silent during calls and Siri.
+- The microphone is only on while the voice control template is visible and the driver says a destination.
+- When the car disables the keyboard, search switches to voice input.
+- No ads, games, social features, messages or payments.
+
+Templates used: map, list, search, voice control and alert. The template depth stays within the limit of 5.
+
+Speed camera alerts are available in the Netherlands only and are off by default.
