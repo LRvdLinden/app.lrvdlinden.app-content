@@ -1,0 +1,29 @@
+Privacyverklaring van Routevrij (iPhone, iPad, Apple Watch)
+Bijgewerkt op 31 december 2026
+
+Kort
+Routevrij heeft geen accounts, geen reclame en geen statistieken. We volgen je niet en verkopen niets. PixelForges in Nederland maakt de app en is verantwoordelijk voor deze gegevens.
+
+Op je toestel
+Thuis en werk, favorieten, recente bestemmingen, opgeslagen routes, je ritten, je parkeerplek en je instellingen staan alleen op je eigen toestel. Je wist ze in de app bij Instellingen, Jouw privacy.
+
+Een route
+Voor een route gaan je beginpunt, je rijrichting, je stops en je bestemming naar onze server. Die vraagt de route op bij FOSSGIS, een vereniging in Duitsland. FOSSGIS ziet onze server en niet jouw toestel. Er gaat geen toestelcode mee. We bewaren de route niet. We tellen wel hoeveel routes er per dag worden gevraagd.
+
+Verkeer en Meerijden
+Tijdens een rit gaat elke paar minuten het stuk route dat nog komt naar onze server, die de files erbij zoekt. Bij Meerijden zijn dat je plek en rijrichting, ongeveer elke minuut. We bewaren dit niet.
+
+Kaart en zoeken op iPhone, iPad en Apple Watch
+De kaart en het zoeken komen van Apple. Apple ziet wat je zoekt, je internetadres en welk stuk kaart je bekijkt. Een locatie die je Watch gebruikt, blijft op je Watch.
+
+Inspreken in de auto
+Met CarPlay kun je zeggen waar je heen wilt. Je iPhone maakt er zelf tekst van. Kan dat niet, dan doet Apple het. Op Android doet de spraakdienst van je auto of telefoon dit. Wij krijgen geen geluid.
+
+Een melding
+Meld je iets, dan bewaren we het soort melding, de plek, de rijrichting en de tijd. Daar hoort een code bij die elke dag verandert, zodat niemand dubbel telt. Ook tellen we meldingen per internetadres in versleutelde vorm. Alles is binnen 24 uur weg. Meldt iemand steeds onzin, dan kunnen we die code 30 dagen blokkeren. Anderen zien alleen het soort, de plek, de tijd en het aantal.
+
+Je internetadres
+Bij elk verzoek ziet onze server je internetadres, zoals elke server op internet. Onze app bewaart dat niet bij je route. Onze hostingpartij kan het kort in een technisch logboek zetten om storingen en misbruik op te lossen.
+
+Je rechten
+Je mag vragen welke gegevens we van je hebben en ze laten wissen. Meestal kunnen we niets vinden, omdat we niets aan jou koppelen. Je kunt een klacht indienen bij de Autoriteit Persoonsgegevens. Vragen stel je via https://lrvdlinden.app/contact

@@ -1,0 +1,37 @@
+(Nederlandse kopie ter informatie, niet uploaden)
+
+WAT DE APP DOET
+Routevrij is een gratis navigatie-app voor auto, fiets en lopen, gericht op Nederland, België en Duitsland. Zonder account, reclame of tracking. De app is er in het Nederlands, Duits, Frans en Engels en volgt de taal van het toestel.
+
+TESTEN
+Inloggen is niet nodig.
+1. Open de app en tik twee keer op "Verder". Kies daarna "Gebruik mijn locatie" of "Nu niet".
+2. Tik op "Waar wil je heen?", typ een adres, bijvoorbeeld "Kamp 12 Amersfoort", en kies een resultaat. Sta je locatie toe.
+3. Kies een route en tik op "Start navigatie". Dat werkt met elk adres dat over de weg te bereiken is, ook buiten Nederland. Stem en rijstroken beginnen zodra je beweegt.
+4. Tijdens de rit: de luidspreker zet de stem uit of aan, "Melden" opent de meldingen en "…" heeft meer opties, zoals een stop toevoegen.
+5. Vergrendel het toestel om de Live Activity met de volgende afslag te zien.
+6. "Meerijden" op het beginscherm waarschuwt zonder route.
+7. Instellingen > "Navigatie": icoon, routes, stem en waarschuwingen. Instellingen > "Jouw privacy": wat de telefoon verlaat, en "Wis alles".
+8. Apple Watch: start een rit op de iPhone en open Routevrij op de Watch.
+
+LEGE SCHERMEN DIE KLOPPEN
+Live verkeer is er in Nederland, Vlaanderen en op Duitse snelwegen. Meldingen werken in Nederland, België en Duitsland en kunnen er nog weinig zijn, want de app is nieuw. Garages met vrije plekken alleen in Nederland.
+
+FLITSPALEN (RICHTLIJN 1.4.4)
+Standaard uit en alleen in Nederland, waar het mag. Elders stuurt onze server er geen. Bij het aanzetten legt de app de regels in Duitsland, Frankrijk en Zwitserland uit. Alcoholcontroles kun je niet zien en niet melden.
+
+MELDINGEN OP DE WEG
+Zeven vaste soorten: flitser (alleen Nederland), file, ongeval, stilstaande auto, iets op de weg, slecht zicht en glad. Geen vrije tekst, foto's, namen of contact. Anderen bevestigen of wijzen af. Alles is binnen 24 uur gewist. Er geldt een maximum aantal.
+
+BRONNEN
+Routes: OpenStreetMap via FOSSGIS. Verkeer: NDW, Autobahn GmbH en Vlaams Verkeerscentrum. Parkeren: RDW. Kaart en zoeken: MapKit. De app is onafhankelijk.
+
+TOESTEMMINGEN
+Locatie tijdens gebruik: navigeren. Locatie en geluid op de achtergrond alleen tijdens een rit of Meerijden die de gebruiker zelf startte. Plekken voor route en verkeer gaan zonder toestelcode naar onze server en worden niet bewaard, alleen de plek van een melding hooguit 24 uur. Microfoon en spraak alleen om in de auto een bestemming te zeggen. Meldingen voor een vertrekherinnering.
+
+AANKOPEN
+Geen aankopen en geen reclame.
+
+OVERIG
+CarPlay gebruikt het navigatierecht (carplay-maps). In het venster staat alleen de kaart; afslagen gaan via CPManeuver.
+De app kan op een rustig moment om een beoordeling vragen, hooguit eens per week. In Instellingen staat een link naar de site van de ontwikkelaar.

@@ -1,0 +1,1 @@
+gps,route,kaart,file,privacy,auto,fiets,wandelen,rijstrook,flitser,snelweg,omleiding,parkeren,reis
