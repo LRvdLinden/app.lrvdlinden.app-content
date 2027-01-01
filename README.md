@@ -81,6 +81,7 @@ De iPhone-app heet sinds versie 1.0.3 **HealthLink** (voorheen HealthSync); de m
 - `HealthSync/Socials/2026-11-09/`: banners voor HealthSync en Apple Health voor Homey samen (Instagram/Facebook post 1:1 en 4:5, story/reels, Facebook- en LinkedIn-cover, Homey-forumbanner) in NL en EN, met postteksten en alt-teksten. Deze tonen nog de oude naam HealthSync.
 - `HealthSync/Homey/2026-12-08/`: Store-assets van de Homey-app `nl.lrvdlinden.applehealth` 1.0.5: app-icoon en afbeeldingen small/large/xlarge, het driver-icoon en de driverafbeeldingen, previews van de 14 widgets (licht en donker), de capability-iconen, en de forumteksten (changelog-topic 1.0.5 en het bijgewerkte starttopic).
 - `HealthSync/Homey/2026-11-09/`: vorige Homey-assets (1.0.3).
+- `HealthSync/OG/`: og-afbeeldingen van de website healthlink.lrvdlinden.app (homepage en privacy, NL en EN, 1200×630). Bron: `tools/og.py` in `LRvdLinden/Apple-HealthSync-ios`, uitvoer in `website/og/`.
 
 De bronbestanden staan in de app-repo's `LRvdLinden/Apple-HealthSync-ios` (`appstore/`) en `LRvdLinden/Apple-HealthSync-Homey` (`assets/`, `drivers/`, `widgets/`).
 
