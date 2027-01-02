@@ -10,3 +10,4 @@ Bron: `tools/og/maak_og.py` in LRvdLinden/app.lrvdlinden.weerzo, uitvoer in `web
 | `radar-nl.jpg` | `/radar` | WeerZo: buienradar live op de kaart |
 | `waarschuwingen-nl.jpg` | `/waarschuwingen` | WeerZo: KNMI-waarschuwingen code geel, oranje en rood |
 | `download-nl.jpg` | `/download`, `/android` | WeerZo als gratis app voor iPhone, iPad, Mac, Apple Watch en Android |
+| `android-nl.jpg` | `/android` | nl | WeerZo voor Android: download de APK met regenalarm, KNMI-waarschuwingen en widgets |
