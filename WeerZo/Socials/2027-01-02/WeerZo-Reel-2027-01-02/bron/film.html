@@ -1,0 +1,126 @@
+<!doctype html>
+<!--
+© 2027 PixelForges. Alle rechten voorbehouden.
+Deze code (geheel of gedeeltelijk) is eigendom van PixelForges en mag niet
+worden gekopieerd, hergebruikt, aangepast of verspreid zonder voorafgaande
+schriftelijke toestemming.
+Toestemming aanvragen: https://pixelforges.nl (contactformulier) of hallo@pixelforges.nl
+
+© 2027 PixelForges. All rights reserved.
+This code (in whole or in part) is the property of PixelForges and may not be
+copied, reused, modified or distributed without prior written permission.
+Request permission: https://pixelforges.nl (contact form) or hallo@pixelforges.nl
+-->
+<html lang="nl"><meta charset="utf-8"><title>WeerZo, reel</title>
+<style>
+@font-face{font-family:I;font-weight:300;src:url(a/inter-300.woff2)}
+@font-face{font-family:I;font-weight:500;src:url(a/inter-500.woff2)}
+@font-face{font-family:I;font-weight:600;src:url(a/inter-600.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(a/inter-800.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}body{background:#000}
+#film{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:I,-apple-system,"SF Pro Display",system-ui,sans-serif;color:#fff}
+#film.kort{height:1350px}
+.s,.bg,#regen{position:absolute;inset:0}
+.kop{position:absolute;left:60px;right:60px;top:250px;text-align:center}.kort .kop{top:64px}
+.kop h1{font-weight:800;font-size:98px;line-height:1.04;letter-spacing:-.03em}.kop h1 span{display:block}
+.kop p{font-weight:600;font-size:42px;margin-top:20px;line-height:1.25;opacity:.92}
+.v{position:absolute;left:0;width:1080px;top:640px;height:1280px}.kort .v{top:430px}
+.tel{position:absolute;background:#0b1020;padding:16px;border-radius:84px;box-shadow:0 40px 90px rgba(0,0,0,.45)}
+.tel .sc{position:relative;border-radius:70px;overflow:hidden}.tel img{display:block;width:100%}
+.tel .sc img+img{position:absolute;left:0;top:0}
+.kaart{position:absolute;border-radius:48px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.35)}.kaart img{display:block;width:100%}
+.glas{position:absolute;background:rgba(255,255,255,.16);border:2px solid rgba(255,255,255,.24);border-radius:48px;box-shadow:0 30px 70px rgba(0,0,0,.25)}
+.lbl{font-size:30px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;opacity:.72}
+.bars{display:flex;align-items:flex-end;gap:16px;height:300px;margin-top:30px}.bars i{flex:1;border-radius:16px 16px 8px 8px;background:linear-gradient(#8fd0ff,#2E7CF6)}
+.pil{position:absolute;white-space:nowrap;border-radius:999px;font-weight:600}
+.melding{position:absolute;left:70px;width:940px;padding:30px 34px;border-radius:44px;background:rgba(245,247,250,.94);color:#111827;display:flex;gap:26px;align-items:center;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.melding img{width:104px;height:104px;border-radius:24px;flex:none}
+.melding .t{display:flex;justify-content:space-between;font-size:30px;color:#6b7280;font-weight:500}
+.melding b{display:block;font-size:40px;font-weight:800;margin-top:4px;letter-spacing:-.01em}
+.melding span.z{display:block;font-size:36px;font-weight:500;line-height:1.25;margin-top:2px}
+.kort #wolk{top:-60px!important;width:440px!important;left:320px!important}.kort #bk{top:250px!important}.kort #p0{top:730px!important}.kort #p3{display:none}
+.badges{display:flex;justify-content:center;gap:28px;align-items:center}.badges img{height:110px;width:auto;display:block}
+</style>
+<div id="film"></div>
+<script>
+const Q=new URLSearchParams(location.search), F=document.getElementById('film'); if(Q.has('kort'))F.className='kort';
+const KORT=Q.has('kort');
+const kl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), uit=x=>1-Math.pow(1-kl(x),3), inuit=x=>{x=kl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}, veer=x=>{x=kl(x);return 1+1.9*Math.pow(x-1,3)+.9*Math.pow(x-1,2)};
+const kop=(a,b,p='',k2='#FFD23F')=>`<div class="kop"><h1><span>${a}</span><span style="color:${k2}">${b}</span></h1>${p?`<p>${p}</p>`:''}</div>`;
+const tel=(id,l,top,w,imgs)=>`<div class="tel" id="${id}" style="left:${l}px;top:${top}px;width:${w}px"><div class="sc">${imgs.map(s=>`<img src="a/${s}">`).join('')}</div></div>`;
+const melding=(id,top,titel,tekst,wanneer='nu')=>`<div class="melding" id="${id}" style="top:${top}px"><img src="a/icoon.png"><div style="flex:1"><div class="t"><span>WeerZo</span><span>${wanneer}</span></div><b>${titel}</b><span class="z">${tekst}</span></div></div>`;
+/* Neerslag per kwartier zoals in de app (illustratie, tijd als op de site op 2 januari) */
+const BARS=[4,4,8,22,48,78,96,70,34,12];
+const T=35, S=[
+ {a:0,b:4.6,bg:'linear-gradient(180deg,#0C1445,#24318F)',h:kop('Droog naar huis','of toch een bui?','Kijk even in WeerZo')+`<div class="v">
+   <svg id="wolk" viewBox="0 0 300 180" style="overflow:visible;position:absolute;left:270px;top:-10px;width:540px"><path d="M78 170a68 68 0 0 1-6-135 84 84 0 0 1 160 22 57 57 0 0 1-6 113Z" fill="#fff"/><path d="M78 170a68 68 0 0 1-6-135 84 84 0 0 1 160 22 57 57 0 0 1-6 113Z" fill="url(#wg)"/><defs><linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset=".5" stop-color="#cfe3ff" stop-opacity="0"/><stop offset="1" stop-color="#9cc3f5" stop-opacity=".8"/></linearGradient></defs></svg>
+   <div class="glas" id="bk" style="left:90px;width:900px;top:330px;padding:44px 50px 40px"><div class="lbl">Neerslag komende 2 uur</div><div class="bars">${BARS.map(h=>`<i data-h="${h}"></i>`).join('')}</div><div style="display:flex;justify-content:space-between;font-size:30px;opacity:.7;margin-top:16px"><span>Nu</span><span>+1 uur</span><span>+2 uur</span></div></div>
+   <div class="pil" id="p0" style="left:540px;top:810px;transform:translateX(-50%);background:#fff;color:#0C1445;font-size:44px;padding:26px 44px;box-shadow:0 20px 50px rgba(0,0,0,.35)">☂︎ Regen verwacht rond 16:15</div></div>`},
+ {a:4.6,b:9.4,bg:'linear-gradient(180deg,#3e78b8,#93b8da)',h:kop('Het weer van','Apple Weer','En de waarschuwingen van het KNMI','#0C1445')+`<div class="v">${tel('t1',220,30,640,['p_home.jpg'])}</div>`},
+ {a:9.4,b:14.4,bg:'#1c4f8f',h:kop('Buienradar live','en 24 uur vooruit','Regen, motregen, sneeuw en onweer','#8FD0FF')+`<div class="v">${tel('t2',220,30,640,['p_radar.jpg','p_r24.jpg'])}
+   <div class="pil" id="p2" style="left:800px;top:520px;background:#2E7CF6;font-size:42px;padding:22px 36px;box-shadow:0 16px 40px rgba(0,0,0,.35)">Live</div></div>`},
+ {a:14.4,b:19.2,bg:'#FFD23F',k:'#0C1445',h:kop('Fietsen of de was','buiten hangen?','WeerZo-tips zeggen wanneer het kan','#2E7CF6')+`<div class="v"><div class="kaart" id="k3" style="left:70px;width:940px;top:40px"><img src="a/c01.png"></div>
+   <div class="pil" id="p3" style="left:540px;top:900px;transform:translateX(-50%);background:#0C1445;color:#fff;font-size:40px;padding:24px 40px">Ook voor hardlopen en de barbecue</div></div>`},
+ {a:19.2,b:23.8,bg:'linear-gradient(180deg,#0C1445,#1c4f8f)',h:kop('Wind mee','of wind tegen?','Fietswind voor heen en terug','#FFD23F')+`<div class="v"><div class="kaart" id="k4" style="left:70px;width:940px;top:60px"><img src="a/c06.png"></div>
+   <svg id="fiets" viewBox="0 0 120 70" style="position:absolute;left:390px;top:700px;width:300px"><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="25" cy="48" r="18"/><circle cx="95" cy="48" r="18"/><path d="M25 48 45 18h34L95 48M45 18l17 30 17-30M60 10h-12M79 18l-4-10h10"/></g></svg>
+   <div id="wind" style="position:absolute;left:0;top:700px;width:1080px;height:200px"></div></div>`},
+ {a:23.8,b:28.2,bg:'#2E7CF6',h:kop('Krabber klaar,','kachel uit?','Krabalarm en de Stookwijzer van het RIVM','#0C1445')+`<div class="v">${melding('m5',40,'Morgenochtend krabben','Rond 07:30 wordt het -2° in Apeldoorn. Houd je krabber klaar.','20:00')}
+   <div class="kaart" id="k5" style="left:280px;width:520px;top:360px"><img src="a/c16.png"></div></div>`},
+ {a:28.2,b:31.6,bg:'linear-gradient(180deg,#0C1445,#24318F)',h:kop('Meldingen, widgets','en Homey','Voor iPhone, iPad, Mac, Apple Watch en Android','#8FD0FF')+`<div class="v">${melding('m6a',40,'Regen op komst','Over 15 min regen in Apeldoorn.')}${melding('m6b',280,'Code geel: gladheid','Gelderland, van 06:00 tot 11:00.','2 min')}
+   <img id="hy" src="a/works-with-homey.png" style="position:absolute;left:355px;top:560px;width:370px;border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.35)"></div>`},
+ {a:31.6,b:T+1,bg:'linear-gradient(170deg,#0C1445 0%,#24318F 55%,#3E88F5 100%)',h:`<div class="v" id="slot" style="text-align:center;top:${KORT?330:560}px">
+   <img id="ic" src="a/icoon.png" style="position:absolute;left:400px;top:-300px;width:280px;border-radius:64px;box-shadow:0 20px 60px rgba(0,0,0,.4)">
+   <h1 style="position:absolute;top:30px;width:100%;font-size:132px;font-weight:800;letter-spacing:-.03em;line-height:1">WeerZo</h1>
+   <p style="position:absolute;top:190px;width:100%;font-size:52px;font-weight:800;color:#FFD23F">Weer, buienradar en KNMI</p>
+   <p style="position:absolute;top:272px;width:100%;font-size:42px;font-weight:600">Gratis en zonder reclame</p>
+   <div style="position:absolute;top:370px;width:100%"><span style="display:inline-block;background:#fff;color:#0C1445;border-radius:999px;font-size:44px;font-weight:800;padding:20px 44px">weerzo.lrvdlinden.app</span></div>
+   <div class="badges" style="position:absolute;top:520px;width:100%"><span style="position:relative;display:block"><img src="a/app-store-badge.svg"><span class="pil" style="top:-28px;right:-14px;background:#2E7CF6;font-size:26px;padding:10px 20px;font-weight:800">Binnenkort</span></span><img src="a/android-badge.svg"></div></div>`}];
+F.innerHTML=S.map((s,i)=>`<div class="bg" id="g${i}" style="background:${s.bg}"></div>`).join('')+'<div id="regen"></div>'+S.map((s,i)=>`<div class="s" id="s${i}" style="color:${s.k||'#fff'}">${s.h}</div>`).join('');
+const $=q=>document.querySelector(q), st=(q,o)=>{const e=typeof q==='string'?$(q):q;if(!e)return;for(const k in o)e.style[k]=o[k]};
+/* vaste regendruppels: zelfde beeld bij elke render */
+let z=7;const rnd=()=>(z=(z*16807)%2147483647)/2147483647;
+const DR=Array.from({length:70},()=>({x:rnd()*1180-50,p:rnd(),v:.55+rnd()*.5,l:40+rnd()*50}));
+$('#regen').innerHTML=DR.map(()=>'<i style="position:absolute;top:0;width:4px;border-radius:2px;background:linear-gradient(rgba(255,255,255,0),rgba(190,220,255,.75))"></i>').join('');
+const WL=Array.from({length:9},(_, i)=>({y:20+i*20,p:rnd(),w:120+rnd()*160}));
+$('#wind').innerHTML=WL.map(()=>'<i style="position:absolute;height:6px;border-radius:3px;background:rgba(143,208,255,.7)"></i>').join('');
+function zet(t){
+ const H=F.offsetHeight;
+ S.forEach((s,i)=>{const v=t>=s.a-.3&&t<s.b+.1, x=kl((t-s.b+.28)/.28), d=$('#s'+i);
+  st('#g'+i,{display:t>=s.a-.3&&t<s.b+.3?'block':'none',clipPath:i?`circle(${inuit((t-s.a+.3)/.6)*2400}px at 540px ${H-200}px)`:'none'});
+  st(d,{display:v?'block':'none',opacity:i?Math.min(kl((t-s.a)/.25),i<S.length-1?1-x:1):1-x});
+  const k=d.querySelector('.kop'); if(k){const r=k.children[0].children; [r[0],r[1],k.children[1]].forEach((n,j)=>{if(n){const q=i?uit((t-s.a-j*.14)/.5):1;st(n,{transform:`translateY(${(1-q)*50}px)`,opacity:q})}})}});
+ /* regen valt in scène 1 (en licht in scène 2) */
+ const rz=t<4.6?kl((t-.3)/.6):t<9.6?.5*(1-kl((t-8.8)/.8)):0;
+ [...$('#regen').children].forEach((n,i)=>{const d=DR[i];const y=((d.p+t*d.v*1.1)%1)*(H+200)-150;st(n,{left:d.x+(y*.08)+'px',transform:`translateY(${y}px)`,height:d.l+'px',opacity:rz})});
+ st('#regen',{display:rz>0?'block':'none',zIndex:t<4.6?0:0});
+ /* scène 1 */
+ st('#wolk',{transform:`translateX(${Math.sin(t*.9)*18}px) scale(${.85+.15*veer(t/.7)})`});
+ st('#bk',{transform:`translateY(${(1-uit((t-.9)/.6))*160}px)`,opacity:kl((t-.9)/.3)});
+ document.querySelectorAll('#bk .bars i').forEach((n,i)=>{const q=uit((t-1.3-i*.09)/.5);n.style.height=(Math.max(3,+n.dataset.h*q))+'%'});
+ {const q=(t-2.6)/.45;st('#p0',{opacity:kl(q*3),transform:`translateX(-50%) scale(${.7+.3*veer(q)})`})}
+ /* scène 2 en 3: telefoons */
+ st('#t1',{transform:`translateY(${(1-uit((t-4.8)/.8))*900}px)`});
+ st('#t2',{transform:`translateY(${(1-uit((t-9.6)/.8))*900}px)`});
+ const im=$('#t2 .sc img+img'); if(im) im.style.opacity=kl((t-12)/.5);
+ {const q=(t-10.6)/.4, q2=(t-12)/.35; const p=$('#p2'); p.textContent=t<12.1?'Live':'+24 uur'; st(p,{opacity:kl(q*3),transform:`scale(${(.7+.3*veer(q))*(t>12?(.85+.15*veer(q2)):1)})`})}
+ /* scène 4: tips */
+ st('#k3',{transform:`translateY(${(1-uit((t-14.6)/.7))*500}px) rotate(${(1-uit((t-14.6)/.9))*-3}deg)`,opacity:kl((t-14.6)/.25)});
+ {const q=(t-15.8)/.45;st('#p3',{opacity:kl(q*3),transform:`translateX(-50%) scale(${.7+.3*veer(q)})`})}
+ /* scène 5: fietswind */
+ st('#k4',{transform:`translateY(${(1-uit((t-19.4)/.7))*500}px)`,opacity:kl((t-19.4)/.25)});
+ st('#fiets',{transform:`translateX(${(1-uit((t-20)/1))*-700+Math.sin(t*6)*3}px)`,opacity:kl((t-20)/.3)});
+ [...$('#wind').children].forEach((n,i)=>{const w=WL[i];const x=((w.p+t*.9)%1)*1400-250;st(n,{left:x+'px',top:w.y+'px',width:w.w+'px',opacity:kl((t-20.3)/.4)*.8})});
+ /* scène 6: krabalarm en stookwijzer */
+ {const v=(t-24.1)/.55;st('#m5',{transform:`translateY(${(1-veer(v))*-140}px) scale(${.94+.06*uit(v)})`,opacity:kl(v*3)})}
+ st('#k5',{transform:`translateY(${(1-uit((t-25)/.6))*400}px) scale(${.9+.1*uit((t-25)/.6)})`,opacity:kl((t-25)/.25)});
+ /* scène 7: meldingen en Homey */
+ [['#m6a',28.5],['#m6b',29.3]].forEach(([q,a])=>{const v=(t-a)/.55;st(q,{transform:`translateY(${(1-veer(v))*-140}px) scale(${.94+.06*uit(v)})`,opacity:kl(v*3)})});
+ {const q=(t-30.1)/.45;st('#hy',{opacity:kl(q*3),transform:`scale(${.7+.3*veer(q)})`})}
+ /* slot */
+ st('#ic',{transform:`scale(${.5+.5*veer((t-31.8)/.6)})`,opacity:kl((t-31.8)/.2)});
+ [...$('#slot').children].slice(1).forEach((n,i)=>{const q=uit((t-32.1-i*.2)/.5);st(n,{opacity:q,transform:`translateY(${(1-q)*40}px)`})});
+}
+window.zet=zet;window.DUUR=T;
+if(!Q.has('render')){const zm=Math.min(innerHeight/F.offsetHeight,1);F.style.zoom=zm;const b=performance.now();(function l(n){zet(((n-b)/1000)%T);requestAnimationFrame(l)})(b)}else zet(0);
+</script>
+</html>

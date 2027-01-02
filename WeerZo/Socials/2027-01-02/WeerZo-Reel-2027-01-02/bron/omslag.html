@@ -1,0 +1,44 @@
+<!doctype html>
+<!--
+© 2027 PixelForges. Alle rechten voorbehouden.
+Deze code (geheel of gedeeltelijk) is eigendom van PixelForges en mag niet
+worden gekopieerd, hergebruikt, aangepast of verspreid zonder voorafgaande
+schriftelijke toestemming.
+Toestemming aanvragen: https://pixelforges.nl (contactformulier) of hallo@pixelforges.nl
+
+© 2027 PixelForges. All rights reserved.
+This code (in whole or in part) is the property of PixelForges and may not be
+copied, reused, modified or distributed without prior written permission.
+Request permission: https://pixelforges.nl (contact form) or hallo@pixelforges.nl
+-->
+<html lang="nl"><meta charset="utf-8"><title>WeerZo, omslag reel</title>
+<style>
+@font-face{font-family:I;font-weight:500;src:url(a/inter-500.woff2)}
+@font-face{font-family:I;font-weight:600;src:url(a/inter-600.woff2)}
+@font-face{font-family:I;font-weight:800;src:url(a/inter-800.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+/* Alles wat telt staat tussen y 420 en 1500: dat blijft zichtbaar in het 1:1-raster (en dus ook in 4:5 en 3:4) */
+body{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:I,-apple-system,system-ui,sans-serif;color:#fff;background:linear-gradient(180deg,#0C1445 0%,#24318F 60%,#3E88F5 100%)}
+#regen i{position:absolute;width:4px;border-radius:2px;background:linear-gradient(rgba(255,255,255,0),rgba(190,220,255,.7))}
+.merk{position:absolute;top:440px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:26px}
+.merk img{width:116px;height:116px;border-radius:28px;box-shadow:0 14px 40px rgba(0,0,0,.4)}.merk b{font-size:72px;font-weight:800;letter-spacing:-.025em}
+h1{position:absolute;top:600px;left:40px;right:40px;text-align:center;font-size:112px;line-height:1.02;font-weight:800;letter-spacing:-.035em}h1 span{display:block;color:#FFD23F}
+.glas{position:absolute;left:110px;width:860px;top:880px;padding:40px 46px 36px;background:rgba(255,255,255,.16);border:2px solid rgba(255,255,255,.24);border-radius:46px;box-shadow:0 30px 70px rgba(0,0,0,.25)}
+.lbl{font-size:28px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;opacity:.72}
+.bars{display:flex;align-items:flex-end;gap:14px;height:270px;margin-top:26px}.bars i{flex:1;border-radius:14px 14px 7px 7px;background:linear-gradient(#8fd0ff,#2E7CF6)}
+.as{display:flex;justify-content:space-between;font-size:28px;opacity:.7;margin-top:14px}
+.pil{position:absolute;top:1350px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#fff;color:#0C1445;font-size:46px;font-weight:600;padding:26px 46px;border-radius:999px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+</style>
+<div id="regen"></div>
+<svg viewBox="0 0 300 180" style="position:absolute;left:370px;top:30px;width:340px;overflow:visible;opacity:.95"><path d="M78 170a68 68 0 0 1-6-135 84 84 0 0 1 160 22 57 57 0 0 1-6 113Z" fill="#fff"/></svg>
+<div class="merk"><img src="a/icoon.png"><b>WeerZo</b></div>
+<h1>Droog naar huis <span>of toch een bui?</span></h1>
+<div class="glas"><div class="lbl">Neerslag komende 2 uur</div><div class="bars">
+<i style="height:4%"></i><i style="height:4%"></i><i style="height:8%"></i><i style="height:22%"></i><i style="height:48%"></i><i style="height:78%"></i><i style="height:96%"></i><i style="height:70%"></i><i style="height:34%"></i><i style="height:12%"></i>
+</div><div class="as"><span>Nu</span><span>+1 uur</span><span>+2 uur</span></div></div>
+<div class="pil">☂︎ Regen verwacht rond 16:15</div>
+<script>
+let z=11;const r=()=>(z=(z*16807)%2147483647)/2147483647;
+document.getElementById('regen').innerHTML=Array.from({length:60},()=>`<i style="left:${r()*1080}px;top:${r()*1920-60}px;height:${40+r()*50}px"></i>`).join('');
+</script>
+</html>
