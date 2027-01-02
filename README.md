@@ -268,3 +268,7 @@ De bronbestanden staan in de app-repo `LRvdLinden/app.lrvdlinden.standr` (`socia
 
 ## Martijn Poppen
 - `Martijn Poppen/OG/`: OG-afbeeldingen van homey.martijnpoppen.nl (Homey-apps van Martijn Poppen) per datum. `MartijnPoppen-OG-2026-12-30.zip`: homepage en 22 app-pagina's, elk in NL en EN, 1200 × 630 JPG, met README (pagina, taal, alt-tekst). Bron: `scripts/make_og.py` in `LRvdLinden/web-martijn-poppen`.
+
+## WeerZo
+- `WeerZo/OG/`: OG-afbeeldingen van weerzo.lrvdlinden.app per datum (zip én uitgepakte map).
+  2027-01-02: homepage (ook privacy en support), weer per plaats, radar, waarschuwingen en download/Android, alleen Nederlands, 1200×630 JPG, met README (pagina, taal, alt-tekst). Bron: `tools/og/maak_og.py` en `web/og/` in LRvdLinden/app.lrvdlinden.weerzo.
